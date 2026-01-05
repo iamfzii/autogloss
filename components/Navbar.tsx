@@ -56,29 +56,18 @@ export default function Navbar({ forceScrolled = false }: NavbarProps) {
   const services = [
     { name: '3-Step Car Detailing', href: '/services/car-detailing', price: '5,000 PKR' },
     { name: '3-Step Compound Polish', href: '/services/general-service', price: '3,500 PKR' },
-<<<<<<< HEAD
     { name: 'Ceramic Coating', href: '/services/ceramic-coating', price: 'Get Quote' },
     { name: 'Glass Coating', href: '/services/glass-coating', price: 'Get Quote' },
-=======
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
   ]
 
   return (
     <>
       {/* Desktop Navbar - Hidden on Mobile */}
       <nav
-<<<<<<< HEAD
         className={`hidden lg:block fixed w-full z-50 transition-all duration-500 ${isScrolled || forceScrolled
-            ? 'bg-white/95 backdrop-blur-2xl shadow-[0_8px_32px_rgba(0,0,0,0.08)] py-3 border-b border-primary-100/50'
-            : 'py-4 bg-transparent'
+          ? 'bg-white/95 backdrop-blur-2xl shadow-[0_8px_32px_rgba(0,0,0,0.08)] py-3 border-b border-primary-100/50'
+          : 'py-4 bg-transparent'
           }`}
-=======
-        className={`hidden lg:block fixed w-full z-50 transition-all duration-500 ${
-          isScrolled || forceScrolled
-            ? 'bg-white/95 backdrop-blur-2xl shadow-[0_8px_32px_rgba(0,0,0,0.08)] py-3 border-b border-primary-100/50'
-            : 'py-4 bg-transparent'
-        }`}
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
@@ -100,18 +89,10 @@ export default function Navbar({ forceScrolled = false }: NavbarProps) {
             <div className="flex items-center space-x-2">
               <Link
                 href="/"
-<<<<<<< HEAD
                 className={`px-5 py-3 font-bold text-sm transition-all duration-500 rounded-xl relative group ${isScrolled || forceScrolled
-                    ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
-                    : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
+                  ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
+                  : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
                   }`}
-=======
-                className={`px-5 py-3 font-bold text-sm transition-all duration-500 rounded-xl relative group ${
-                  isScrolled || forceScrolled
-                    ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
-                    : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
-                }`}
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
               >
                 <span className="relative z-10">Home</span>
                 <span className="absolute inset-0 rounded-xl bg-gradient-to-r from-primary-100 to-accent-100 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
@@ -119,18 +100,10 @@ export default function Navbar({ forceScrolled = false }: NavbarProps) {
 
               <Link
                 href="/about"
-<<<<<<< HEAD
                 className={`px-5 py-3 font-bold text-sm transition-all duration-500 rounded-xl relative group ${isScrolled || forceScrolled
-                    ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
-                    : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
+                  ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
+                  : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
                   }`}
-=======
-                className={`px-5 py-3 font-bold text-sm transition-all duration-500 rounded-xl relative group ${
-                  isScrolled || forceScrolled
-                    ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
-                    : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
-                }`}
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
               >
                 <span className="relative z-10">About</span>
                 <span className="absolute inset-0 rounded-xl bg-gradient-to-r from-primary-100 to-accent-100 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
@@ -138,18 +111,10 @@ export default function Navbar({ forceScrolled = false }: NavbarProps) {
 
               {/* Services Dropdown */}
               <div className="relative group">
-<<<<<<< HEAD
                 <button className={`px-5 py-3 font-bold text-sm transition-all duration-500 flex items-center gap-1 rounded-xl ${isScrolled || forceScrolled
-                    ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
-                    : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
+                  ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
+                  : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
                   }`}>
-=======
-                <button className={`px-5 py-3 font-bold text-sm transition-all duration-500 flex items-center gap-1 rounded-xl ${
-                  isScrolled || forceScrolled
-                    ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
-                    : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
-                }`}>
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
                   Services
                   <FaChevronDown className="w-3 h-3 transform group-hover:rotate-180 transition-transform duration-500" />
                 </button>
@@ -172,18 +137,10 @@ export default function Navbar({ forceScrolled = false }: NavbarProps) {
 
               <Link
                 href="/contact"
-<<<<<<< HEAD
                 className={`px-5 py-3 font-bold text-sm transition-all duration-500 rounded-xl relative group ${isScrolled || forceScrolled
-                    ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
-                    : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
+                  ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
+                  : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
                   }`}
-=======
-                className={`px-5 py-3 font-bold text-sm transition-all duration-500 rounded-xl relative group ${
-                  isScrolled || forceScrolled
-                    ? 'text-dark-100 hover:text-primary-700 hover:bg-primary-50'
-                    : 'text-white hover:text-accent-400 hover:bg-white/10 drop-shadow-sm'
-                }`}
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
               >
                 <span className="relative z-10">Contact</span>
                 <span className="absolute inset-0 rounded-xl bg-gradient-to-r from-primary-100 to-accent-100 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
@@ -194,18 +151,10 @@ export default function Navbar({ forceScrolled = false }: NavbarProps) {
             <div className="flex items-center gap-3">
               <a
                 href="tel:+923211193183"
-<<<<<<< HEAD
                 className={`flex items-center gap-2 px-5 py-3 font-bold text-sm transition-all duration-500 border-2 rounded-xl relative overflow-hidden group ${isScrolled || forceScrolled
-                    ? 'text-dark-100 hover:text-primary-700 border-primary-200 hover:border-primary-400 hover:shadow-[0_8px_24px_rgba(3,105,161,0.15)]'
-                    : 'text-white hover:text-white border-white/40 hover:border-white/60 hover:shadow-[0_8px_24px_rgba(255,255,255,0.2)] drop-shadow-lg'
+                  ? 'text-dark-100 hover:text-primary-700 border-primary-200 hover:border-primary-400 hover:shadow-[0_8px_24px_rgba(3,105,161,0.15)]'
+                  : 'text-white hover:text-white border-white/40 hover:border-white/60 hover:shadow-[0_8px_24px_rgba(255,255,255,0.2)] drop-shadow-lg'
                   }`}
-=======
-                className={`flex items-center gap-2 px-5 py-3 font-bold text-sm transition-all duration-500 border-2 rounded-xl relative overflow-hidden group ${
-                  isScrolled || forceScrolled
-                    ? 'text-dark-100 hover:text-primary-700 border-primary-200 hover:border-primary-400 hover:shadow-[0_8px_24px_rgba(3,105,161,0.15)]'
-                    : 'text-white hover:text-white border-white/40 hover:border-white/60 hover:shadow-[0_8px_24px_rgba(255,255,255,0.2)] drop-shadow-lg'
-                }`}
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
               >
                 <FaPhone className="text-sm relative z-10 group-hover:animate-pulse" />
                 <span className="relative z-10">0321-1193183</span>

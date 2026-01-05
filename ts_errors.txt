@@ -1,0 +1,165 @@
+app/page.tsx(12,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(14,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(15,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(59,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(91,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(107,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(131,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(137,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(140,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(146,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(149,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(150,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(278,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(280,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(282,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(292,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(309,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(310,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(324,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(335,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(336,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(466,17): error TS1005: '</' expected.
+app/page.tsx(468,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(760,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(761,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(896,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(897,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1288,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1316,42): error TS1005: '</' expected.
+app/page.tsx(1317,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1319,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1321,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1340,15): error TS1128: Declaration or statement expected.
+app/page.tsx(1341,13): error TS1109: Expression expected.
+app/page.tsx(1342,11): error TS1109: Expression expected.
+app/page.tsx(1345,16): error TS1005: ';' expected.
+app/page.tsx(1350,55): error TS1005: '</' expected.
+app/page.tsx(1351,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1353,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1355,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1382,93): error TS1005: '</' expected.
+app/page.tsx(1383,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1385,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1387,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1388,25): error TS1005: ',' expected.
+app/page.tsx(1389,23): error TS1109: Expression expected.
+app/page.tsx(1390,21): error TS1109: Expression expected.
+app/page.tsx(1391,19): error TS1128: Declaration or statement expected.
+app/page.tsx(1392,17): error TS1109: Expression expected.
+app/page.tsx(1392,18): error TS1128: Declaration or statement expected.
+app/page.tsx(1393,15): error TS1128: Declaration or statement expected.
+app/page.tsx(1394,13): error TS1109: Expression expected.
+app/page.tsx(1395,11): error TS1109: Expression expected.
+app/page.tsx(1398,16): error TS1005: ';' expected.
+app/page.tsx(1399,13): error TS2657: JSX expressions must have one parent element.
+app/page.tsx(1407,11): error TS1128: Declaration or statement expected.
+app/page.tsx(1408,9): error TS1109: Expression expected.
+app/page.tsx(1409,7): error TS1109: Expression expected.
+app/page.tsx(1412,16): error TS1005: ';' expected.
+app/page.tsx(1412,53): error TS1005: ';' expected.
+app/page.tsx(1520,7): error TS1128: Declaration or statement expected.
+app/page.tsx(1523,16): error TS1005: ';' expected.
+app/page.tsx(1532,81): error TS1005: '</' expected.
+app/page.tsx(1533,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1535,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1537,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1546,11): error TS1128: Declaration or statement expected.
+app/page.tsx(1558,9): error TS1128: Declaration or statement expected.
+app/page.tsx(1559,7): error TS1109: Expression expected.
+app/page.tsx(1562,16): error TS1005: ';' expected.
+app/page.tsx(1571,56): error TS1005: '</' expected.
+app/page.tsx(1572,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1574,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1576,1): error TS1185: Merge conflict marker encountered.
+app/page.tsx(1590,11): error TS1128: Declaration or statement expected.
+app/page.tsx(1612,9): error TS1128: Declaration or statement expected.
+app/page.tsx(1613,7): error TS1109: Expression expected.
+app/page.tsx(1616,20): error TS1109: Expression expected.
+app/page.tsx(1619,5): error TS1128: Declaration or statement expected.
+app/page.tsx(1620,3): error TS1109: Expression expected.
+app/page.tsx(1621,1): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(13,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(15,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(17,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(27,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(29,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(31,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(49,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(51,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(53,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(75,68): error TS1005: '</' expected.
+app/services/car-detailing/page.tsx(76,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(77,17): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(77,26): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(77,34): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(77,54): error TS1005: '(' expected.
+app/services/car-detailing/page.tsx(77,58): error TS1005: ')' expected.
+app/services/car-detailing/page.tsx(77,72): error TS1005: ';' expected.
+app/services/car-detailing/page.tsx(77,86): error TS1005: ';' expected.
+app/services/car-detailing/page.tsx(77,95): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(77,100): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(77,103): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(77,112): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(77,117): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(77,123): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(77,127): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(77,140): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(77,161): error TS1005: ';' expected.
+app/services/car-detailing/page.tsx(77,167): error TS1434: Unexpected keyword or identifier.
+app/services/car-detailing/page.tsx(78,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(80,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(81,15): error TS1003: Identifier expected.
+app/services/car-detailing/page.tsx(83,15): error TS2657: JSX expressions must have one parent element.
+app/services/car-detailing/page.tsx(103,13): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(106,18): error TS1005: ';' expected.
+app/services/car-detailing/page.tsx(107,15): error TS2657: JSX expressions must have one parent element.
+app/services/car-detailing/page.tsx(128,13): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(129,11): error TS1109: Expression expected.
+app/services/car-detailing/page.tsx(130,9): error TS1109: Expression expected.
+app/services/car-detailing/page.tsx(131,7): error TS1109: Expression expected.
+app/services/car-detailing/page.tsx(134,16): error TS1005: ';' expected.
+app/services/car-detailing/page.tsx(150,7): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(153,16): error TS1005: ';' expected.
+app/services/car-detailing/page.tsx(172,7): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(175,16): error TS1005: ';' expected.
+app/services/car-detailing/page.tsx(181,80): error TS1005: '</' expected.
+app/services/car-detailing/page.tsx(182,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(184,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(186,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(187,11): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(190,16): error TS1005: ';' expected.
+app/services/car-detailing/page.tsx(231,81): error TS1005: '</' expected.
+app/services/car-detailing/page.tsx(232,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(233,21): error TS2657: JSX expressions must have one parent element.
+app/services/car-detailing/page.tsx(234,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(236,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(238,19): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(239,17): error TS1109: Expression expected.
+app/services/car-detailing/page.tsx(240,15): error TS1109: Expression expected.
+app/services/car-detailing/page.tsx(240,16): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(241,13): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(247,11): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(250,16): error TS1005: ';' expected.
+app/services/car-detailing/page.tsx(270,14): error TS1005: ':' expected.
+app/services/car-detailing/page.tsx(290,79): error TS1005: '</' expected.
+app/services/car-detailing/page.tsx(291,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(292,19): error TS2657: JSX expressions must have one parent element.
+app/services/car-detailing/page.tsx(293,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(295,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(297,17): error TS1005: ',' expected.
+app/services/car-detailing/page.tsx(298,15): error TS1109: Expression expected.
+app/services/car-detailing/page.tsx(299,13): error TS1109: Expression expected.
+app/services/car-detailing/page.tsx(299,14): error TS1005: ',' expected.
+app/services/car-detailing/page.tsx(300,11): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(312,9): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(313,7): error TS1109: Expression expected.
+app/services/car-detailing/page.tsx(316,16): error TS1005: ';' expected.
+app/services/car-detailing/page.tsx(326,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(328,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(330,1): error TS1185: Merge conflict marker encountered.
+app/services/car-detailing/page.tsx(343,7): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(345,7): error TS2657: JSX expressions must have one parent element.
+app/services/car-detailing/page.tsx(347,5): error TS1128: Declaration or statement expected.
+app/services/car-detailing/page.tsx(348,3): error TS1109: Expression expected.
+app/services/car-detailing/page.tsx(349,1): error TS1128: Declaration or statement expected.

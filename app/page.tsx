@@ -9,10 +9,7 @@ import StructuredData from '@/components/StructuredData'
 import { OptimizedFadeIn, OptimizedScaleIn } from '@/components/OptimizedAnimations'
 import { FaStar, FaCheckCircle, FaShieldAlt, FaClock, FaAward, FaCar, FaTools, FaCouch, FaTint, FaUser, FaPhone, FaMapMarkerAlt, FaCalendar, FaWhatsapp, FaFire, FaTimes, FaChevronLeft, FaChevronRight } from '@/lib/icons'
 import { useSmoothScroll } from '@/hooks/useSmoothScroll'
-<<<<<<< HEAD
 import Portal from '@/components/Portal'
-=======
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
 
 // Lazy load non-critical components with loading optimization
 const Footer = dynamic(() => import('@/components/Footer'), {
@@ -56,7 +53,6 @@ export default function Home() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
   const [isLightboxOpen, setIsLightboxOpen] = useState(false)
   const [lightboxImage, setLightboxImage] = useState('')
-<<<<<<< HEAD
   const [lightboxScrollY, setLightboxScrollY] = useState(0)
   const transformationImages = [
     {
@@ -88,23 +84,6 @@ export default function Home() {
       src: '/images/Trims and Tyres Restoration.jpg',
       title: 'Trim & Tire Restoration',
       description: 'Bring back the deep black look to plastic and rubber'
-=======
-  const transformationImages = [
-    {
-      src: '/images/exterior-paint.jpg',
-      title: 'Complete Paint Restoration',
-      description: 'From oxidized paint to mirror-like finish'
-    },
-    {
-      src: '/images/autogloss.pk.jpg',
-      title: 'Full Car Detailing',
-      description: 'Complete interior and exterior transformation'
-    },
-    {
-      src: '/images/exterior-paint.jpg',
-      title: 'Engine Bay Detailing',
-      description: 'Professional engine cleaning and protection'
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
     }
   ]
 
@@ -128,26 +107,18 @@ export default function Home() {
   }, [transformationImages.length])
 
   const openLightbox = (imageSrc: string) => {
-<<<<<<< HEAD
     setLightboxScrollY(window.scrollY)
     setLightboxImage(imageSrc)
     setIsLightboxOpen(true)
     // Lock body scroll when lightbox is open
     document.body.style.overflow = 'hidden'
-=======
-    setLightboxImage(imageSrc)
-    setIsLightboxOpen(true)
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
   }
 
   const closeLightbox = () => {
     setIsLightboxOpen(false)
     setLightboxImage('')
-<<<<<<< HEAD
     // Restore body scroll
     document.body.style.overflow = ''
-=======
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
   }
 
   const nextImage = () => {
@@ -275,11 +246,7 @@ export default function Home() {
       name: "3-Step Car Detailing",
       description: "Complete transformation with our proven 3-step process",
       price: "Rs. 5,000",
-<<<<<<< HEAD
       features: ["Exterior Wash & Dry", "Interior Deep Clean", "Engine Bay Detailing", "Exterior Polish"],
-=======
-      features: ["Exterior Wash & Dry", "Interior Deep Clean", "Engine Bay Detailing", "Paint Correction"],
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
       href: "/services/car-detailing"
     },
     {
@@ -289,7 +256,6 @@ export default function Home() {
       price: "Rs. 3,500",
       features: ["Cutting", "Polishing", "Finishing", "Mirror Gloss"],
       href: "/services/general-service"
-<<<<<<< HEAD
     },
     {
       icon: FaShieldAlt,
@@ -306,8 +272,6 @@ export default function Home() {
       price: "WhatsApp for Quote",
       features: ["Water Repellent", "Anti-Glare", "Scratch Resistant", "Enhanced Visibility"],
       href: "/services/glass-coating"
-=======
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
     }
   ]
 
@@ -321,7 +285,6 @@ export default function Home() {
       name: "3-Step Compound Polish",
       price: "Rs. 3,500",
       popular: false,
-<<<<<<< HEAD
     },
     {
       name: "Ceramic Coating",
@@ -332,8 +295,6 @@ export default function Home() {
       name: "Glass Coating",
       price: "Get Quote",
       popular: false,
-=======
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
     }
   ]
 
@@ -465,7 +426,6 @@ export default function Home() {
         </div>
       </section>
 
-<<<<<<< HEAD
       {/* Services Section */}
       <section className="section-spacing bg-primary-50" id="services">
         <div className="container-apple">
@@ -757,8 +717,6 @@ export default function Home() {
         )}
       </section>
 
-=======
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
       {/* Why Choose AutoGloss - Guide-Focused */}
       <section className="section-spacing bg-white relative">
         <div className="container-apple">
@@ -893,399 +851,6 @@ export default function Home() {
         </div>
       </section>
 
-<<<<<<< HEAD
-=======
-      {/* Transformation Gallery with Autoplay Carousel */}
-      <section className="section-spacing bg-gradient-to-b from-primary-50 to-white relative overflow-hidden">
-        {/* Background Decoration */}
-        <div className="absolute inset-0 opacity-5">
-          <div className="absolute top-0 left-1/4 w-64 h-64 bg-accent-500 rounded-full blur-3xl"></div>
-          <div className="absolute bottom-0 right-1/4 w-64 h-64 bg-primary-500 rounded-full blur-3xl"></div>
-        </div>
-
-        <div className="container-apple relative z-10">
-          {/* Section Header */}
-          <div className="text-center mb-10 md:mb-14 space-y-3 max-w-3xl mx-auto">
-            <div className="inline-block px-4 py-2 bg-gradient-to-r from-primary-100 to-accent-100 rounded-full mb-3">
-              <span className="text-sm font-bold text-primary-900">Transformation Gallery</span>
-            </div>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary-900 tracking-tight">
-              See The Transformation
-            </h2>
-            <p className="text-base md:text-lg text-primary-600">
-              From dull and worn to stunning and pristine - real transformations by AutoGloss
-            </p>
-          </div>
-
-          {/* Autoplay Image Carousel */}
-          <div className="mb-12 md:mb-16 relative">
-            <div className="relative overflow-hidden rounded-2xl">
-              {/* Carousel Images */}
-              <div className="relative aspect-[16/9] md:aspect-[21/9]">
-                {transformationImages.map((image, index) => (
-                  <div
-                    key={index}
-                    className={`absolute inset-0 transition-opacity duration-700 ${index === currentImageIndex ? 'opacity-100' : 'opacity-0'}`}
-                    onClick={() => openLightbox(image.src)}
-                  >
-                    <Image
-                      src={image.src}
-                      alt={image.title}
-                      fill
-                      className="object-cover cursor-pointer hover:scale-105 transition-transform duration-700"
-                      sizes="100vw"
-                      priority={index === 0}
-                    />
-
-                    {/* Overlay Gradient */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
-
-                    {/* Before/After Labels */}
-                    <div className="absolute top-6 left-6 flex gap-3">
-                      <span className="bg-red-600 text-white px-4 py-2 rounded-lg text-sm font-bold shadow-2xl">BEFORE</span>
-                      <span className="bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-bold shadow-2xl">AFTER</span>
-                    </div>
-
-                    {/* Click to View Full Size */}
-                    <div className="absolute top-6 right-6 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/30">
-                      <span className="text-white text-sm font-semibold">🔍 Click to View Full</span>
-                    </div>
-
-                    {/* Bottom Info Overlay */}
-                    <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 text-white">
-                      <div className="max-w-4xl">
-                        <h3 className="text-2xl md:text-4xl font-bold mb-2 drop-shadow-lg">
-                          {image.title}
-                        </h3>
-                        <p className="text-base md:text-lg text-white/90 drop-shadow-md">
-                          {image.description}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              {/* Navigation Arrows */}
-              <button
-                onClick={prevImage}
-                className="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/90 hover:bg-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-all duration-300 z-10"
-                aria-label="Previous image"
-              >
-                <FaChevronLeft className="text-primary-900 text-xl" />
-              </button>
-              <button
-                onClick={nextImage}
-                className="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/90 hover:bg-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-all duration-300 z-10"
-                aria-label="Next image"
-              >
-                <FaChevronRight className="text-primary-900 text-xl" />
-              </button>
-
-              {/* Carousel Indicators */}
-              <div className="absolute bottom-24 left-0 right-0 flex justify-center gap-3 z-10">
-                {transformationImages.map((_, index) => (
-                  <button
-                    key={index}
-                    onClick={() => setCurrentImageIndex(index)}
-                    className={`transition-all duration-300 ${index === currentImageIndex ? 'w-12 h-3 bg-white' : 'w-3 h-3 bg-white/50 hover:bg-white/75'} rounded-full`}
-                    aria-label={`Go to image ${index + 1}`}
-                  />
-                ))}
-              </div>
-            </div>
-          </div>
-
-          {/* 3-Step Process - Non-Card Style */}
-          <div className="mb-12 md:mb-16">
-            <h3 className="text-2xl md:text-3xl font-bold text-primary-900 text-center mb-12">
-              Our 3-Step Transformation Process
-            </h3>
-
-            {/* Timeline Style Process */}
-            <div className="max-w-4xl mx-auto px-4 sm:px-0">
-              {/* Step 1 */}
-              <div className="relative pl-16 md:pl-12 pb-12 border-l-4 border-primary-400">
-                <div className="absolute -left-[28px] md:-left-[30px] top-0 w-12 h-12 md:w-14 md:h-14 bg-gradient-to-br from-primary-600 to-primary-700 rounded-full flex items-center justify-center text-white text-xl md:text-2xl font-bold shadow-xl">
-                  1
-                </div>
-                <div className="ml-2 md:ml-4">
-                  <h4 className="text-xl md:text-2xl font-bold text-primary-900 mb-2 md:mb-3">Deep Cleaning</h4>
-                  <p className="text-primary-600 leading-relaxed text-sm md:text-base">
-                    Thorough wash, decontamination, and preparation removes all dirt, grime, and contaminants. We start with a complete pre-wash to soften dirt, followed by a pH-neutral hand wash and clay bar treatment to remove embedded contaminants.
-                  </p>
-                </div>
-              </div>
-
-              {/* Step 2 */}
-              <div className="relative pl-16 md:pl-12 pb-12 border-l-4 border-accent-400">
-                <div className="absolute -left-[28px] md:-left-[30px] top-0 w-12 h-12 md:w-14 md:h-14 bg-gradient-to-br from-accent-500 to-accent-600 rounded-full flex items-center justify-center text-white text-xl md:text-2xl font-bold shadow-xl">
-                  2
-                </div>
-                <div className="ml-2 md:ml-4">
-                  <h4 className="text-xl md:text-2xl font-bold text-primary-900 mb-2 md:mb-3">Restoration</h4>
-                  <p className="text-primary-600 leading-relaxed text-sm md:text-base">
-                    Paint correction removes swirls, scratches, and oxidation for a flawless finish. Using professional-grade compounds and polishes, we eliminate imperfections and restore your car's paint to showroom condition.
-                  </p>
-                </div>
-              </div>
-
-              {/* Step 3 */}
-              <div className="relative pl-16 md:pl-12">
-                <div className="absolute -left-[28px] md:-left-[30px] top-0 w-12 h-12 md:w-14 md:h-14 bg-gradient-to-br from-primary-700 to-accent-600 rounded-full flex items-center justify-center text-white text-xl md:text-2xl font-bold shadow-xl">
-                  3
-                </div>
-                <div className="ml-2 md:ml-4">
-                  <h4 className="text-xl md:text-2xl font-bold text-primary-900 mb-2 md:mb-3">Protection</h4>
-                  <p className="text-primary-600 leading-relaxed text-sm md:text-base">
-                    Ceramic coating and sealant provide long-lasting protection and incredible shine. We apply premium protection products that shield your paint from UV rays, contaminants, and environmental damage for months.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* CTA Banner */}
-          <div className="relative overflow-hidden rounded-2xl">
-            <div className="absolute inset-0 bg-gradient-to-r from-primary-900 via-primary-800 to-accent-900"></div>
-            <div className="absolute inset-0 opacity-10">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-white rounded-full blur-3xl"></div>
-              <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent-400 rounded-full blur-3xl"></div>
-            </div>
-
-            <div className="relative p-8 md:p-12 text-center">
-              <h3 className="text-2xl md:text-4xl font-bold text-white mb-4">
-                Transform Your Car Today
-              </h3>
-              <p className="text-primary-200 text-base md:text-lg mb-8 max-w-2xl mx-auto">
-                Experience the same stunning results - book your transformation now
-              </p>
-
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a
-                  href="https://wa.me/923211193183"
-                  className="inline-flex items-center gap-3 bg-[#25D366] hover:bg-[#20BA59] text-white px-8 py-4 rounded-xl font-bold shadow-2xl hover:shadow-[0_20px_60px_rgba(37,211,102,0.4)] hover:scale-105 transition-all duration-300"
-                >
-                  <FaWhatsapp className="text-2xl" />
-                  <span>Book via WhatsApp</span>
-                </a>
-                <Link
-                  href="/services/car-detailing"
-                  className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white px-8 py-4 rounded-xl font-bold backdrop-blur-sm border border-white/30 hover:scale-105 transition-all duration-300"
-                >
-                  <span>View Full Service</span>
-                  <span>→</span>
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Lightbox Modal */}
-        {isLightboxOpen && (
-          <div
-            className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center p-4"
-            onClick={closeLightbox}
-          >
-            <button
-              onClick={closeLightbox}
-              className="absolute top-4 right-4 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white text-2xl transition-all duration-300"
-              aria-label="Close lightbox"
-            >
-              <FaTimes />
-            </button>
-            <div className="relative max-w-7xl w-full h-full flex items-center justify-center">
-              <Image
-                src={lightboxImage}
-                alt="Full size transformation image"
-                fill
-                className="object-contain"
-                onClick={(e) => e.stopPropagation()}
-              />
-            </div>
-          </div>
-        )}
-      </section>
-
-      {/* Services Section */}
-      <section className="section-spacing bg-primary-50" id="services">
-        <div className="container-apple">
-          <div className="text-center mb-6 md:mb-10 space-y-3 max-w-3xl mx-auto">
-            <h2 className="subheading-apple">Our Main Services</h2>
-            <p className="text-base md:text-lg text-primary-600">
-              Choose from our range of professional car care services
-            </p>
-          </div>
-
-          {/* Mobile: Horizontal Scroll */}
-          <div className="md:hidden -mx-4 sm:-mx-6">
-            <div className="flex gap-4 overflow-x-auto pb-6 snap-x snap-mandatory scrollbar-hide px-4 sm:px-6">
-              {services.map((service, index) => (
-                <Link
-                  key={index}
-                  href={service.href}
-                  className="card-apple p-6 group flex-shrink-0 w-[300px] snap-center"
-                >
-                  <div className="space-y-4">
-                    <div className="w-14 h-14 bg-gradient-to-br from-primary-600 to-primary-700 rounded-2xl flex items-center justify-center shadow-lg">
-                      <service.icon className="text-white text-2xl" />
-                    </div>
-
-                    <div className="space-y-2">
-                      <h3 className="text-xl font-bold text-primary-900">{service.name}</h3>
-                      <p className="text-primary-600 text-sm leading-relaxed">{service.description}</p>
-                    </div>
-
-                    <div className="pt-2">
-                      <p className="text-3xl font-bold text-accent-500">{service.price}</p>
-                      <p className="text-xs text-primary-500 mt-1">Fixed Package Price</p>
-                    </div>
-
-                    <ul className="space-y-2 text-sm text-primary-600">
-                      {service.features.map((feature, idx) => (
-                        <li key={idx} className="flex items-center gap-2">
-                          <div className="w-1.5 h-1.5 bg-accent-400 rounded-full flex-shrink-0"></div>
-                          <span>{feature}</span>
-                        </li>
-                      ))}
-                    </ul>
-
-                    <div className="pt-3 border-t border-primary-200">
-                      <div className="inline-flex items-center gap-2 text-primary-700 font-semibold text-sm">
-                        <span>View Details</span>
-                        <span>→</span>
-                      </div>
-                    </div>
-                  </div>
-                </Link>
-              ))}
-            </div>
-            <div className="flex justify-center gap-2 mt-4">
-              {services.map((_, index) => (
-                <div key={index} className="w-2 h-2 rounded-full bg-primary-400"></div>
-              ))}
-            </div>
-          </div>
-
-          {/* Desktop: Grid - Full Width for 2 Services */}
-          <div className="hidden md:grid md:grid-cols-2 gap-6 lg:gap-8 max-w-6xl mx-auto">
-            {services.map((service, index) => (
-              <Link
-                key={index}
-                href={service.href}
-                className="card-apple p-8 lg:p-10 group"
-              >
-                <div className="space-y-6">
-                  <div className="w-16 h-16 lg:w-20 lg:h-20 bg-gradient-to-br from-primary-600 to-primary-700 rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
-                    <service.icon className="text-white text-3xl lg:text-4xl" />
-                  </div>
-
-                  <div className="space-y-3">
-                    <h3 className="text-2xl lg:text-3xl font-bold text-primary-900">{service.name}</h3>
-                    <p className="text-primary-600 text-base lg:text-lg leading-relaxed">{service.description}</p>
-                  </div>
-
-                  <div className="pt-3">
-                    <p className="text-3xl lg:text-4xl font-bold text-accent-500">{service.price}</p>
-                    <p className="text-sm text-primary-500 mt-1">Fixed Package Price</p>
-                  </div>
-
-                  <ul className="space-y-3 text-base text-primary-600">
-                    {service.features.map((feature, idx) => (
-                      <li key={idx} className="flex items-center gap-3">
-                        <div className="w-2 h-2 bg-accent-400 rounded-full flex-shrink-0"></div>
-                        <span>{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  <div className="pt-4 border-t border-primary-200">
-                    <div className="inline-flex items-center gap-2 text-primary-700 font-semibold text-sm group-hover:text-primary-900 transition-colors">
-                      <span>View Details</span>
-                      <span className="group-hover:translate-x-1 transition-transform">→</span>
-                    </div>
-                  </div>
-                </div>
-              </Link>
-            ))}
-          </div>
-
-          {/* Addon Services */}
-          <div className="mt-16 md:mt-20">
-            <div className="text-center mb-8 md:mb-10 space-y-3 max-w-3xl mx-auto">
-              <div className="inline-block px-4 py-2 bg-gradient-to-r from-accent-100 to-primary-100 rounded-full mb-2">
-                <span className="text-sm font-bold text-primary-900">Addon Services</span>
-              </div>
-              <h2 className="text-3xl md:text-4xl font-bold text-primary-900 tracking-tight">
-                Enhance Your Service
-              </h2>
-              <p className="text-base md:text-lg text-primary-600">
-                Add these professional services to any package for just Rs. 1,000 each
-              </p>
-            </div>
-
-            {/* Mobile: Horizontal Scroll */}
-            <div className="lg:hidden -mx-4 sm:-mx-6">
-              <div className="flex gap-4 overflow-x-auto pb-6 snap-x snap-mandatory scrollbar-hide px-4 sm:px-6">
-                {[{"name": "HeadLight Restoration", "description": "Professional restoration to remove yellowing and cloudiness", "icon": "💡"}, {"name": "Trim Restoration", "description": "Restore faded plastic trims to their original black finish", "icon": "✨"}, {"name": "Fabric & Carpet Cleaning", "description": "Deep cleaning and stain removal for all fabric surfaces", "icon": "🧼"}] .map((addon, index) => (
-                  <div
-                    key={index}
-                    className="bg-white rounded-2xl shadow-apple p-6 border-2 border-primary-100 flex-shrink-0 w-[280px] snap-center"
-                  >
-                    <div className="text-center space-y-4">
-                      <div className="text-5xl mb-3">{addon.icon}</div>
-                      <h3 className="text-xl font-bold text-primary-900">{addon.name}</h3>
-                      <p className="text-sm text-primary-600 leading-relaxed">{addon.description}</p>
-                      <div className="pt-3 border-t border-primary-200">
-                        <p className="text-2xl font-bold text-accent-500">Rs. 1,000</p>
-                        <p className="text-xs text-primary-500 mt-1">Add to any service</p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-              <div className="flex justify-center gap-2 mt-4">
-                {[1, 2, 3].map((index) => (
-                  <div key={index} className="w-2 h-2 rounded-full bg-accent-400"></div>
-                ))}
-              </div>
-            </div>
-
-            {/* Desktop: Grid */}
-            <div className="hidden lg:grid lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-              {[{"name": "HeadLight Restoration", "description": "Professional restoration to remove yellowing and cloudiness", "icon": "💡"}, {"name": "Trim Restoration", "description": "Restore faded plastic trims to their original black finish", "icon": "✨"}, {"name": "Fabric & Carpet Cleaning", "description": "Deep cleaning and stain removal for all fabric surfaces", "icon": "🧼"}] .map((addon, index) => (
-                <div
-                  key={index}
-                  className="bg-white rounded-2xl shadow-apple p-6 border-2 border-primary-100 hover:border-accent-400 hover:shadow-apple-xl transition-all duration-300 hover:-translate-y-1"
-                >
-                  <div className="text-center space-y-4">
-                    <div className="text-5xl mb-3">{addon.icon}</div>
-                    <h3 className="text-xl font-bold text-primary-900">{addon.name}</h3>
-                    <p className="text-sm text-primary-600 leading-relaxed">{addon.description}</p>
-                    <div className="pt-3 border-t border-primary-200">
-                      <p className="text-2xl font-bold text-accent-500">Rs. 1,000</p>
-                      <p className="text-xs text-primary-500 mt-1">Add to any service</p>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="text-center mt-8">
-              <p className="text-sm text-primary-600 mb-4">Add these services during booking via WhatsApp</p>
-              <a
-                href="https://wa.me/923211193183"
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-accent-500 to-accent-600 hover:from-accent-600 hover:to-accent-700 text-white px-6 py-3 rounded-xl font-bold shadow-apple-lg hover:shadow-apple-xl hover:scale-105 transition-all duration-300"
-              >
-                <FaWhatsapp className="text-xl" />
-                <span>Book with Addons</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
       {/* How It Works */}
       <section className="section-spacing bg-gradient-to-b from-white to-primary-50 relative overflow-hidden">
         {/* Background Pattern */}
@@ -1314,11 +879,7 @@ export default function Home() {
               <div className="absolute left-8 top-12 bottom-12 w-1 bg-gradient-to-b from-primary-300 via-accent-400 to-primary-300"></div>
 
               <div className="space-y-8">
-<<<<<<< HEAD
                 {[{ "step": "1", "icon": FaPhone, "title": "Book Online", "description": "Choose your service and schedule a convenient time", "color": "from-primary-600 to-primary-700" }, { "step": "2", "icon": FaCalendar, "title": "Confirm Date", "description": "We'll confirm your booking via WhatsApp", "color": "from-accent-500 to-accent-600" }, { "step": "3", "icon": FaCar, "title": "We Come to You", "description": "Our team arrives at your location with all equipment", "color": "from-primary-700 to-primary-800" }, { "step": "4", "icon": FaStar, "title": "Enjoy Results", "description": "Drive away with a car that looks brand new", "color": "from-accent-600 to-accent-700" }].map((item, index) => (
-=======
-                {[{"step": "1", "icon": FaPhone, "title": "Book Online", "description": "Choose your service and schedule a convenient time", "color": "from-primary-600 to-primary-700"}, {"step": "2", "icon": FaCalendar, "title": "Confirm Date", "description": "We'll confirm your booking via WhatsApp", "color": "from-accent-500 to-accent-600"}, {"step": "3", "icon": FaCar, "title": "We Come to You", "description": "Our team arrives at your location with all equipment", "color": "from-primary-700 to-primary-800"}, {"step": "4", "icon": FaStar, "title": "Enjoy Results", "description": "Drive away with a car that looks brand new", "color": "from-accent-600 to-accent-700"}] .map((item, index) => (
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
                   <div key={index} className="relative flex items-start gap-4 pl-2">
                     {/* Step circle */}
                     <div className={`relative z-10 flex-shrink-0 w-16 h-16 bg-gradient-to-br ${item.color} rounded-full flex items-center justify-center shadow-lg`}>
@@ -1348,11 +909,7 @@ export default function Home() {
               <div className="absolute top-16 left-0 right-0 h-1 bg-gradient-to-r from-primary-300 via-accent-400 to-primary-300"></div>
 
               <div className="grid grid-cols-4 gap-4">
-<<<<<<< HEAD
                 {[{ "step": "1", "icon": FaPhone, "title": "Book Online", "description": "Choose your service and schedule a convenient time", "color": "from-primary-600 to-primary-700" }, { "step": "2", "icon": FaCalendar, "title": "Confirm Date", "description": "We'll confirm your booking via WhatsApp", "color": "from-accent-500 to-accent-600" }, { "step": "3", "icon": FaCar, "title": "We Come to You", "description": "Our team arrives at your location with all equipment", "color": "from-primary-700 to-primary-800" }, { "step": "4", "icon": FaStar, "title": "Enjoy Results", "description": "Drive away with a car that looks brand new", "color": "from-accent-600 to-accent-700" }].map((item, index) => (
-=======
-                {[{"step": "1", "icon": FaPhone, "title": "Book Online", "description": "Choose your service and schedule a convenient time", "color": "from-primary-600 to-primary-700"}, {"step": "2", "icon": FaCalendar, "title": "Confirm Date", "description": "We'll confirm your booking via WhatsApp", "color": "from-accent-500 to-accent-600"}, {"step": "3", "icon": FaCar, "title": "We Come to You", "description": "Our team arrives at your location with all equipment", "color": "from-primary-700 to-primary-800"}, {"step": "4", "icon": FaStar, "title": "Enjoy Results", "description": "Drive away with a car that looks brand new", "color": "from-accent-600 to-accent-700"}] .map((item, index) => (
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
                   <div key={index} className="relative text-center group">
                     {/* Step number badge */}
                     <div className={`relative z-10 w-16 h-16 mx-auto bg-gradient-to-br ${item.color} rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform duration-300`}>
@@ -1380,11 +937,7 @@ export default function Home() {
                     {index < 3 && (
                       <div className="absolute top-16 -right-2 transform translate-x-1/2 text-accent-400 hidden lg:block">
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
-<<<<<<< HEAD
                           <path d="M10 0l10 10-10 10V0z" />
-=======
-                          <path d="M10 0l10 10-10 10V0z"/>
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
                         </svg>
                       </div>
                     )}
@@ -1530,11 +1083,7 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-<<<<<<< HEAD
             {["DHA Phase 1-9", "Gulberg", "Johar Town", "Model Town", "Bahria Town", "Cantt", "Garden Town", "Faisal Town", "Wapda Town", "Cavalry Ground"].map((area, index) => (
-=======
-            {["DHA Phase 1-9", "Gulberg", "Johar Town", "Model Town", "Bahria Town", "Cantt", "Garden Town", "Faisal Town", "Wapda Town", "Cavalry Ground"] .map((area, index) => (
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
               <div
                 key={index}
                 className="bg-white rounded-xl p-4 text-center border-2 border-primary-100 hover:border-primary-400 hover:shadow-apple transition-all duration-300"
@@ -1569,11 +1118,7 @@ export default function Home() {
           </div>
 
           <div className="max-w-3xl mx-auto space-y-4">
-<<<<<<< HEAD
             {[{ "question": "How long does a full car detailing take?", "answer": "A complete car detailing typically takes 2-3 hours depending on the vehicle's condition and size. We never rush to ensure the best results." }, { "question": "Do you come to my location?", "answer": "Yes! We offer mobile detailing services across all major areas of Lahore. We bring all equipment and products to your preferred location." }, { "question": "What payment methods do you accept?", "answer": "We accept cash, bank transfer, JazzCash, EasyPaisa, and all major credit/debit cards for your convenience." }, { "question": "Is the service guaranteed?", "answer": "Absolutely! We offer 100% satisfaction guarantee. If you're not happy with our work, we'll make it right or refund your money." }, { "question": "What products do you use?", "answer": "We use only premium, eco-friendly detailing products that are safe for your car's paint, interior, and the environment." }].map((faq, index) => (
-=======
-            {[{"question": "How long does a full car detailing take?", "answer": "A complete car detailing typically takes 2-3 hours depending on the vehicle's condition and size. We never rush to ensure the best results."}, {"question": "Do you come to my location?", "answer": "Yes! We offer mobile detailing services across all major areas of Lahore. We bring all equipment and products to your preferred location."}, {"question": "What payment methods do you accept?", "answer": "We accept cash, bank transfer, JazzCash, EasyPaisa, and all major credit/debit cards for your convenience."}, {"question": "Is the service guaranteed?", "answer": "Absolutely! We offer 100% satisfaction guarantee. If you're not happy with our work, we'll make it right or refund your money."}, {"question": "What products do you use?", "answer": "We use only premium, eco-friendly detailing products that are safe for your car's paint, interior, and the environment."}].map((faq, index) => (
->>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
               <details
                 key={index}
                 className="card-apple p-6 group cursor-pointer"

@@ -10,7 +10,11 @@ const CTASection = dynamic(() => import('@/components/CTASection'), { ssr: false
 
 export const metadata: Metadata = {
   title: '3-Step Car Detailing Service - Rs. 5,000 - AutoGloss Lahore',
+<<<<<<< HEAD
   description: 'Professional 3-Step Car Detailing in Lahore. Exterior wash, interior deep clean, engine bay detailing, exterior polish & more. Only Rs. 5,000. Book now!',
+=======
+  description: 'Professional 3-Step Car Detailing in Lahore. Exterior wash, interior deep clean, engine bay detailing, paint correction & more. Only Rs. 5,000. Book now!',
+>>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
   keywords: 'car detailing lahore, 3 step detailing, paint correction lahore, interior cleaning, engine bay cleaning',
 }
 
@@ -20,7 +24,11 @@ export default function CarDetailingPage() {
     "Interior Deep Clean",
     "Engine Bay & Detailing",
     "Door Jambs & Hidden Spots Cleaning",
+<<<<<<< HEAD
     "Exterior Polish (Swirl Removal)",
+=======
+    "Paint Correction (Swirl Removal)",
+>>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
     "Leather Cleaning & Conditioning"
   ]
 
@@ -38,7 +46,11 @@ export default function CarDetailingPage() {
     {
       step: "3",
       title: "Finishing Touches",
+<<<<<<< HEAD
       desc: "Engine bay detailing, door jambs cleaning, and professional exterior polish for swirl removal"
+=======
+      desc: "Engine bay detailing, door jambs cleaning, and professional paint correction for swirl removal"
+>>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
     }
   ]
 
@@ -61,7 +73,11 @@ export default function CarDetailingPage() {
               </h1>
 
               <p className="text-xl text-gray-600 leading-relaxed">
+<<<<<<< HEAD
                 Complete vehicle transformation with our proven 3-step process. From exterior wash to interior deep clean and professional exterior polish - we cover it all.
+=======
+                Complete vehicle transformation with our proven 3-step process. From exterior wash to interior deep clean and professional paint correction - we cover it all.
+>>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
               </p>
 
               <div className="flex flex-wrap gap-6 text-sm">
@@ -163,7 +179,11 @@ export default function CarDetailingPage() {
               <span className="text-sm font-bold text-primary-900">Addon Services</span>
             </div>
             <h2 className="section-heading">Enhance Your Detailing Package</h2>
+<<<<<<< HEAD
             <p className="text-xl text-gray-600">Add these professional services for just Rs. 2,000 each</p>
+=======
+            <p className="text-xl text-gray-600">Add these professional services for just Rs. 1,000 each</p>
+>>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
           </div>
 
           {/* Mobile: Horizontal Scroll */}
@@ -209,7 +229,11 @@ export default function CarDetailingPage() {
                   </div>
 
                   <div className="pt-4 border-t border-primary-300 text-center">
+<<<<<<< HEAD
                     <p className="text-3xl font-bold text-primary-700">Rs. 2,000</p>
+=======
+                    <p className="text-3xl font-bold text-primary-700">Rs. 1,000</p>
+>>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
                     <p className="text-xs text-gray-500 mt-1">Add to your package</p>
                   </div>
                 </div>
@@ -264,7 +288,11 @@ export default function CarDetailingPage() {
                 </div>
 
                 <div className="pt-4 border-t border-primary-300 text-center">
+<<<<<<< HEAD
                   <p className="text-3xl font-bold text-primary-700">Rs. 2,000</p>
+=======
+                  <p className="text-3xl font-bold text-primary-700">Rs. 1,000</p>
+>>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
                   <p className="text-xs text-gray-500 mt-1">Add to your package</p>
                 </div>
               </div>
@@ -295,7 +323,11 @@ export default function CarDetailingPage() {
           <div className="grid md:grid-cols-3 gap-8 animate-fade-up duration-500">
             {[
               { title: "Complete Coverage", desc: "Every part of your car gets professional attention" },
+<<<<<<< HEAD
               { title: "Exterior Polish", desc: "Remove swirls and restore your paint's shine" },
+=======
+              { title: "Paint Correction", desc: "Remove swirls and restore your paint's shine" },
+>>>>>>> 08a66ec786eef830f38644482aa524ec5d706dad
               { title: "Engine Bay Detailing", desc: "Clean engine bay for better performance" },
               { title: "Leather Care", desc: "Professional cleaning and conditioning" },
               { title: "Fixed Price", desc: "Rs. 5,000 - No hidden charges" },

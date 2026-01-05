@@ -62,7 +62,6 @@ export default function BookingForm({ services }: { services: Service[] }) {
         : [...prev.addons, addonName]
     }))
   }
-
   const handleNext = () => {
     const currentErrors = validateCurrentStep()
     if (Object.keys(currentErrors).length === 0) {
@@ -303,127 +302,136 @@ export default function BookingForm({ services }: { services: Service[] }) {
             )}
 
             {/* Addon Services - Tag Style */}
-            {formData.service && formData.vehicleType && (
-              <div className="space-y-2 animate-fade-up">
-                <label className="text-xs font-semibold text-dark-50 block">Add-on Services <span className="text-dark-400 font-normal">(Optional)</span></label>
-                <div className="flex flex-wrap gap-2">
-                  {addonServices.map((addon) => (
-                    <button
-                      key={addon.name}
-                      onClick={() => toggleAddon(addon.name)}
-                      className={`px-3 py-1.5 rounded-full border-2 text-xs font-semibold transition-all duration-200 flex items-center gap-1.5 ${formData.addons.includes(addon.name)
-                        ? 'border-accent-500 bg-accent-50 text-accent-700 shadow-sm'
-                        : 'border-dark-200 text-dark-400 hover:border-accent-300 hover:text-accent-600'
-                        }`}
-                    >
-                      {formData.addons.includes(addon.name) && (
-                        <FaCheckCircle className="text-accent-500 text-xs" />
-                      )}
-                      <span>{addon.name}</span>
-                      <span className="text-dark-400">+{addon.price}</span>
-                    </button>
-                  ))}
+            {
+              formData.service && formData.vehicleType && (
+                <div className="space-y-2 animate-fade-up">
+                  <label className="text-xs font-semibold text-dark-50 block">Add-on Services <span className="text-dark-400 font-normal">(Optional)</span></label>
+                  <div className="flex flex-wrap gap-2">
+                    {addonServices.map((addon) => (
+                      <button
+                        key={addon.name}
+                        onClick={() => toggleAddon(addon.name)}
+                        className={`px-3 py-1.5 rounded-full border-2 text-xs font-semibold transition-all duration-200 flex items-center gap-1.5 ${formData.addons.includes(addon.name)
+                          ? 'border-accent-500 bg-accent-50 text-accent-700 shadow-sm'
+                          : 'border-dark-200 text-dark-400 hover:border-accent-300 hover:text-accent-600'
+                          }`}
+                      >
+                        {formData.addons.includes(addon.name) && (
+                          <FaCheckCircle className="text-accent-500 text-xs" />
+                        )}
+                        <span>{addon.name}</span>
+                        <span className="text-dark-400">+{addon.price}</span>
+                      </button>
+                    ))}
+                  </div>
+                  {formData.addons.length > 0 && (
+                    <p className="text-xs text-accent-600 font-medium">
+                      {formData.addons.length} addon{formData.addons.length > 1 ? 's' : ''} selected
+                    </p>
+                  )}
                 </div>
-                {formData.addons.length > 0 && (
-                  <p className="text-xs text-accent-600 font-medium">
-                    {formData.addons.length} addon{formData.addons.length > 1 ? 's' : ''} selected
-                  </p>
-                )}
-              </div>
-            )}
+              )
+            }
           </div>
-        )}
+        )
+        }
 
         {/* Step 2: Contact Info */}
-        {currentStep === 2 && (
-          <div className="space-y-3 animate-fade-up">
-            <div className="text-center mb-4">
-              <FaUser className="text-3xl text-primary-600 mx-auto mb-2" />
-              <h3 className="text-base font-semibold text-primary-900 mb-1">Your Information</h3>
-              <p className="text-xs text-primary-600">How can we reach you?</p>
-            </div>
-            <div className="space-y-2">
-              <div>
-                <label className="text-xs font-medium text-primary-700 mb-1 block">Full Name *</label>
-                <input
-                  type="text"
-                  value={formData.name}
-                  onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="w-full px-3 py-2 text-sm border-2 border-primary-200 rounded-xl focus:border-primary-600 focus:outline-none transition-colors"
-                  placeholder="Enter your name"
-                />
+        {
+          currentStep === 2 && (
+            <div className="space-y-3 animate-fade-up">
+              <div className="text-center mb-4">
+                <FaUser className="text-3xl text-primary-600 mx-auto mb-2" />
+                <h3 className="text-base font-semibold text-primary-900 mb-1">Your Information</h3>
+                <p className="text-xs text-primary-600">How can we reach you?</p>
               </div>
-              <div>
-                <label className="text-xs font-medium text-primary-700 mb-1 block">Phone Number *</label>
-                <input
-                  type="tel"
-                  value={formData.phone}
-                  onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                  className="w-full px-3 py-2 text-sm border-2 border-primary-200 rounded-xl focus:border-primary-600 focus:outline-none transition-colors"
-                  placeholder="03XX-XXXXXXX"
-                />
+              <div className="space-y-2">
+                <div>
+                  <label className="text-xs font-medium text-primary-700 mb-1 block">Full Name *</label>
+                  <input
+                    type="text"
+                    value={formData.name}
+                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                    className="w-full px-3 py-2 text-sm border-2 border-primary-200 rounded-xl focus:border-primary-600 focus:outline-none transition-colors"
+                    placeholder="Enter your name"
+                  />
+                </div>
+                <div>
+                  <label className="text-xs font-medium text-primary-700 mb-1 block">Phone Number *</label>
+                  <input
+                    type="tel"
+                    value={formData.phone}
+                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                    className="w-full px-3 py-2 text-sm border-2 border-primary-200 rounded-xl focus:border-primary-600 focus:outline-none transition-colors"
+                    placeholder="03XX-XXXXXXX"
+                  />
+                </div>
               </div>
             </div>
-          </div>
-        )}
+          )
+        }
 
         {/* Step 3: Address + Date */}
-        {currentStep === 3 && (
-          <div className="space-y-3 animate-fade-up">
-            <div className="text-center mb-4">
-              <FaMapMarkerAlt className="text-3xl text-primary-600 mx-auto mb-2" />
-              <h3 className="text-base font-semibold text-primary-900 mb-1">Location & Date</h3>
-              <p className="text-xs text-primary-600">Where and when?</p>
-            </div>
-            <div className="space-y-2">
-              <div>
-                <label className="text-xs font-medium text-primary-700 mb-1 block">Complete Address *</label>
-                <textarea
-                  value={formData.address}
-                  onChange={(e) => setFormData({ ...formData, address: e.target.value })}
-                  rows={2}
-                  className="w-full px-3 py-2 text-sm border-2 border-primary-200 rounded-xl focus:border-primary-600 focus:outline-none transition-colors resize-none"
-                  placeholder="House/Flat #, Street, Area..."
-                />
+        {
+          currentStep === 3 && (
+            <div className="space-y-3 animate-fade-up">
+              <div className="text-center mb-4">
+                <FaMapMarkerAlt className="text-3xl text-primary-600 mx-auto mb-2" />
+                <h3 className="text-base font-semibold text-primary-900 mb-1">Location & Date</h3>
+                <p className="text-xs text-primary-600">Where and when?</p>
               </div>
-              <div>
-                <label className="text-xs font-medium text-primary-700 mb-1 block">Select Date *</label>
-                <input
-                  type="date"
-                  value={formData.date}
-                  onChange={(e) => setFormData({ ...formData, date: e.target.value })}
-                  min={new Date().toISOString().split('T')[0]}
-                  className="w-full px-3 py-2 text-sm border-2 border-primary-200 rounded-xl focus:border-primary-600 focus:outline-none transition-colors"
-                />
+              <div className="space-y-2">
+                <div>
+                  <label className="text-xs font-medium text-primary-700 mb-1 block">Complete Address *</label>
+                  <textarea
+                    value={formData.address}
+                    onChange={(e) => setFormData({ ...formData, address: e.target.value })}
+                    rows={2}
+                    className="w-full px-3 py-2 text-sm border-2 border-primary-200 rounded-xl focus:border-primary-600 focus:outline-none transition-colors resize-none"
+                    placeholder="House/Flat #, Street, Area..."
+                  />
+                </div>
+                <div>
+                  <label className="text-xs font-medium text-primary-700 mb-1 block">Select Date *</label>
+                  <input
+                    type="date"
+                    value={formData.date}
+                    onChange={(e) => setFormData({ ...formData, date: e.target.value })}
+                    min={new Date().toISOString().split('T')[0]}
+                    className="w-full px-3 py-2 text-sm border-2 border-primary-200 rounded-xl focus:border-primary-600 focus:outline-none transition-colors"
+                  />
+                </div>
               </div>
             </div>
-          </div>
-        )}
+          )
+        }
 
         {/* Step 4: Time */}
-        {currentStep === 4 && (
-          <div className="space-y-3 animate-fade-up">
-            <div className="text-center mb-4">
-              <FaClock className="text-3xl text-primary-600 mx-auto mb-2" />
-              <h3 className="text-base font-semibold text-primary-900 mb-1">Choose Time</h3>
-              <p className="text-xs text-primary-600">Select your preferred slot</p>
+        {
+          currentStep === 4 && (
+            <div className="space-y-3 animate-fade-up">
+              <div className="text-center mb-4">
+                <FaClock className="text-3xl text-primary-600 mx-auto mb-2" />
+                <h3 className="text-base font-semibold text-primary-900 mb-1">Choose Time</h3>
+                <p className="text-xs text-primary-600">Select your preferred slot</p>
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                {timeSlots.map((time) => (
+                  <button
+                    key={time}
+                    onClick={() => setFormData({ ...formData, time })}
+                    className={`p-3 rounded-xl border-2 font-semibold text-sm transition-all duration-300 ${formData.time === time
+                      ? 'border-primary-600 bg-primary-50 text-primary-900'
+                      : 'border-primary-200 text-primary-700 hover:border-primary-400'
+                      }`}
+                  >
+                    {time}
+                  </button>
+                ))}
+              </div>
             </div>
-            <div className="grid grid-cols-2 gap-2">
-              {timeSlots.map((time) => (
-                <button
-                  key={time}
-                  onClick={() => setFormData({ ...formData, time })}
-                  className={`p-3 rounded-xl border-2 font-semibold text-sm transition-all duration-300 ${formData.time === time
-                    ? 'border-primary-600 bg-primary-50 text-primary-900'
-                    : 'border-primary-200 text-primary-700 hover:border-primary-400'
-                    }`}
-                >
-                  {time}
-                </button>
-              ))}
-            </div>
-          </div>
-        )}
+          )
+        }
       </div>
 
       {/* Navigation Buttons */}
@@ -437,30 +445,32 @@ export default function BookingForm({ services }: { services: Service[] }) {
           </button>
         )}
 
-        {currentStep < totalSteps ? (
-          <button
-            onClick={handleNext}
-            disabled={!isStepValid()}
-            className={`flex-1 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 ${isStepValid()
-              ? 'bg-primary-900 text-white hover:bg-primary-800'
-              : 'bg-primary-300 text-primary-600 cursor-not-allowed'
-              }`}
-          >
-            Continue
-          </button>
-        ) : (
-          <button
-            onClick={handleSubmit}
-            disabled={!isStepValid() || isSubmitting}
-            className={`flex-1 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 ${isStepValid() && !isSubmitting
-              ? 'bg-[#25D366] text-white hover:bg-[#20BA59]'
-              : 'bg-primary-300 text-primary-600 cursor-not-allowed'
-              }`}
-          >
-            <FaWhatsapp className="text-lg" />
-            <span>Confirm on WhatsApp</span>
-          </button>
-        )}
+        {
+          currentStep < totalSteps ? (
+            <button
+              onClick={handleNext}
+              disabled={!isStepValid()}
+              className={`flex-1 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 ${isStepValid()
+                ? 'bg-primary-900 text-white hover:bg-primary-800'
+                : 'bg-primary-300 text-primary-600 cursor-not-allowed'
+                }`}
+            >
+              Continue
+            </button>
+          ) : (
+            <button
+              onClick={handleSubmit}
+              disabled={!isStepValid() || isSubmitting}
+              className={`flex-1 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 ${isStepValid() && !isSubmitting
+                ? 'bg-[#25D366] text-white hover:bg-[#20BA59]'
+                : 'bg-primary-300 text-primary-600 cursor-not-allowed'
+                }`}
+            >
+              <FaWhatsapp className="text-lg" />
+              <span>Confirm on WhatsApp</span>
+            </button>
+          )
+        }
       </div>
     </div>
   )

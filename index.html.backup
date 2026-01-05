@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Car Detailing Lahore | Transform Your Car Today</title>
+    <meta name="description" content="Lahore's #1 Premium Car Detailing Service. Professional ceramic coating, paint correction & interior detailing. Same-day service available!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">ELITE SHINE</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="booking.html" class="btn-primary nav-btn">Book Now</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Psychological Triggers -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="urgency-badge">
+                <span class="pulse-dot"></span>
+                <span>3 Slots Left Today</span>
+            </div>
+            <h1 class="hero-title">
+                Transform Your Car Into A
+                <span class="gradient-text">Showroom Masterpiece</span>
+            </h1>
+            <p class="hero-subtitle">Lahore's Most Trusted Premium Car Detailing Service Since 2018</p>
+
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <span class="feature-icon">⚡</span>
+                    <span>Same Day Service</span>
+                </div>
+                <div class="hero-feature">
+                    <span class="feature-icon">🛡️</span>
+                    <span>100% Satisfaction</span>
+                </div>
+                <div class="hero-feature">
+                    <span class="feature-icon">⭐</span>
+                    <span>2000+ Happy Clients</span>
+                </div>
+            </div>
+
+            <div class="hero-cta">
+                <a href="booking.html" class="btn-primary btn-large">
+                    <span>Book Your Transformation</span>
+                    <span class="btn-icon">→</span>
+                </a>
+                <button class="btn-secondary btn-large" id="watchVideoBtn">
+                    <span class="play-icon">▶</span>
+                    <span>Watch Process</span>
+                </button>
+            </div>
+
+            <div class="social-proof">
+                <div class="rating-stars">★★★★★</div>
+                <p>Rated 4.9/5 by 500+ Customers on Google</p>
+            </div>
+        </div>
+
+        <!-- Floating particles for visual interest -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="trust-bar">
+        <div class="container">
+            <div class="trust-items">
+                <div class="trust-item">
+                    <div class="trust-icon">🏆</div>
+                    <div class="trust-text">
+                        <strong>Award Winning</strong>
+                        <span>Best in Lahore 2023</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">💎</div>
+                    <div class="trust-text">
+                        <strong>Premium Products</strong>
+                        <span>Imported Materials Only</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">👨‍🔧</div>
+                    <div class="trust-text">
+                        <strong>Expert Team</strong>
+                        <span>Certified Detailers</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">⏱️</div>
+                    <div class="trust-text">
+                        <strong>Fast Service</strong>
+                        <span>2-4 Hours Average</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem-Solution Section (Psychological) -->
+    <section class="problem-solution">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">THE PROBLEM</span>
+                <h2>Is Your Car Losing Its <span class="highlight">Premium Look</span>?</h2>
+            </div>
+
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">😟</div>
+                    <h3>Dull Paint</h3>
+                    <p>Swirl marks and oxidation making your car look old and neglected</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">🤢</div>
+                    <h3>Interior Odors</h3>
+                    <p>Embarrassing smells when clients or family enter your car</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">💸</div>
+                    <h3>Resale Value Drop</h3>
+                    <p>Poor maintenance reducing your car's market value by 30%+</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">⏳</div>
+                    <h3>Time Waste</h3>
+                    <p>Hours spent cleaning with mediocre results that don't last</p>
+                </div>
+            </div>
+
+            <div class="solution-cta">
+                <h3>We Fix All Of This In Just <span class="gradient-text">One Session</span></h3>
+                <a href="booking.html" class="btn-primary btn-large">Get Your Free Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="services-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">OUR SERVICES</span>
+                <h2>Premium Detailing Packages</h2>
+                <p>Choose the perfect package for your car's needs</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-package="basic">
+                    <div class="service-badge">POPULAR</div>
+                    <div class="service-icon">🚗</div>
+                    <h3>Basic Detail</h3>
+                    <div class="service-price">
+                        <span class="price-from">From</span>
+                        <span class="price-amount">Rs. 3,500</span>
+                    </div>
+                    <ul class="service-features">
+                        <li>✓ Exterior Wash & Wax</li>
+                        <li>✓ Interior Vacuum</li>
+                        <li>✓ Dashboard Polish</li>
+                        <li>✓ Tire Shine</li>
+                        <li>✓ Window Cleaning</li>
+                    </ul>
+                    <a href="booking.html?package=basic" class="btn-outline">Select Package</a>
+                </div>
+
+                <div class="service-card featured" data-package="premium">
+                    <div class="service-badge premium-badge">BEST VALUE</div>
+                    <div class="service-icon">💎</div>
+                    <h3>Premium Detail</h3>
+                    <div class="service-price">
+                        <span class="price-from">From</span>
+                        <span class="price-amount">Rs. 7,999</span>
+                    </div>
+                    <ul class="service-features">
+                        <li>✓ Everything in Basic</li>
+                        <li>✓ Clay Bar Treatment</li>
+                        <li>✓ Machine Polish</li>
+                        <li>✓ Leather Conditioning</li>
+                        <li>✓ Engine Bay Cleaning</li>
+                        <li>✓ Headlight Restoration</li>
+                    </ul>
+                    <a href="booking.html?package=premium" class="btn-primary">Select Package</a>
+                </div>
+
+                <div class="service-card" data-package="elite">
+                    <div class="service-badge">ULTIMATE</div>
+                    <div class="service-icon">👑</div>
+                    <h3>Elite Detail</h3>
+                    <div class="service-price">
+                        <span class="price-from">From</span>
+                        <span class="price-amount">Rs. 15,999</span>
+                    </div>
+                    <ul class="service-features">
+                        <li>✓ Everything in Premium</li>
+                        <li>✓ Ceramic Coating (6 months)</li>
+                        <li>✓ Paint Correction</li>
+                        <li>✓ Interior Deep Steam</li>
+                        <li>✓ Odor Removal Treatment</li>
+                        <li>✓ 3-Month Protection</li>
+                    </ul>
+                    <a href="booking.html?package=elite" class="btn-outline">Select Package</a>
+                </div>
+            </div>
+
+            <div class="services-link">
+                <a href="services.html">View All Services & Add-ons →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Gallery -->
+    <section class="before-after">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">REAL RESULTS</span>
+                <h2>See The <span class="gradient-text">Transformation</span></h2>
+                <p>Real photos from our Lahore clients - no filters, just results</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="before-after-card">
+                    <div class="ba-slider">
+                        <div class="ba-before">
+                            <div class="ba-label">BEFORE</div>
+                            <div class="ba-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        </div>
+                        <div class="ba-after">
+                            <div class="ba-label">AFTER</div>
+                            <div class="ba-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        </div>
+                        <div class="ba-handle">
+                            <span>⟷</span>
+                        </div>
+                    </div>
+                    <p class="ba-caption">Honda Civic - Premium Detail Package</p>
+                </div>
+
+                <div class="before-after-card">
+                    <div class="ba-slider">
+                        <div class="ba-before">
+                            <div class="ba-label">BEFORE</div>
+                            <div class="ba-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        </div>
+                        <div class="ba-after">
+                            <div class="ba-label">AFTER</div>
+                            <div class="ba-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                        </div>
+                        <div class="ba-handle">
+                            <span>⟷</span>
+                        </div>
+                    </div>
+                    <p class="ba-caption">Toyota Corolla - Elite Detail Package</p>
+                </div>
+
+                <div class="before-after-card">
+                    <div class="ba-slider">
+                        <div class="ba-before">
+                            <div class="ba-label">BEFORE</div>
+                            <div class="ba-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+                        </div>
+                        <div class="ba-after">
+                            <div class="ba-label">AFTER</div>
+                            <div class="ba-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                        </div>
+                        <div class="ba-handle">
+                            <span>⟷</span>
+                        </div>
+                    </div>
+                    <p class="ba-caption">Suzuki Alto - Basic Detail Package</p>
+                </div>
+            </div>
+
+            <a href="gallery.html" class="btn-outline">View Full Gallery</a>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">CUSTOMER REVIEWS</span>
+                <h2>What Our Clients Say</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Absolutely phenomenal service! My 5-year-old car looks brand new. The ceramic coating is worth every penny. Highly recommend Elite Shine!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AK</div>
+                        <div class="author-info">
+                            <strong>Ahmed Khan</strong>
+                            <span>DHA Phase 5, Lahore</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Best detailing experience in Lahore! Professional staff, premium products, and amazing results. They removed stains I thought were permanent!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div class="author-info">
+                            <strong>Sarah Malik</strong>
+                            <span>Gulberg, Lahore</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"I've tried 3 other detailers before. Elite Shine is on another level. The attention to detail is incredible. Now I come here every month!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ZA</div>
+                        <div class="author-info">
+                            <strong>Zain Abbas</strong>
+                            <span>Johar Town, Lahore</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgency Section -->
+    <section class="urgency-section">
+        <div class="container">
+            <div class="urgency-content">
+                <h2>Limited Availability This Week</h2>
+                <p>We limit our daily bookings to ensure premium quality for every car</p>
+                <div class="countdown-timer" id="countdownTimer">
+                    <div class="timer-block">
+                        <span class="timer-number" id="hours">12</span>
+                        <span class="timer-label">Hours</span>
+                    </div>
+                    <div class="timer-block">
+                        <span class="timer-number" id="minutes">45</span>
+                        <span class="timer-label">Minutes</span>
+                    </div>
+                    <div class="timer-block">
+                        <span class="timer-number" id="seconds">30</span>
+                        <span class="timer-label">Seconds</span>
+                    </div>
+                </div>
+                <p class="urgency-note">Next available slots filling fast for this week</p>
+                <a href="booking.html" class="btn-primary btn-large pulse-button">Book Your Slot Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">WHY ELITE SHINE</span>
+                <h2>Why 2000+ Car Owners Trust Us</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-large">🔬</div>
+                    <h3>Premium Products</h3>
+                    <p>We use only imported, pH-balanced products that protect your car's paint and interior</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-large">👨‍🎓</div>
+                    <h3>Trained Experts</h3>
+                    <p>Our team is certified in advanced detailing techniques and paint correction methods</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-large">🛡️</div>
+                    <h3>Satisfaction Guarantee</h3>
+                    <p>Not happy? We'll redo it for free or give you a full refund - no questions asked</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-large">📱</div>
+                    <h3>Real-Time Updates</h3>
+                    <p>Get progress photos via WhatsApp while we work on your car</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-large">🚗</div>
+                    <h3>Doorstep Service</h3>
+                    <p>We come to your location in DHA, Gulberg, Johar Town & more areas</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-large">💳</div>
+                    <h3>Flexible Payment</h3>
+                    <p>Cash, card, bank transfer, or pay in installments available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready To Transform Your Car?</h2>
+                <p>Join 2000+ satisfied customers who trusted us with their vehicles</p>
+                <div class="cta-buttons">
+                    <a href="booking.html" class="btn-primary btn-large">Book Now - Get 15% Off</a>
+                    <a href="contact.html" class="btn-secondary btn-large">Call Us: +92 300 1234567</a>
+                </div>
+                <p class="cta-guarantee">🛡️ 100% Satisfaction Guaranteed or Money Back</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">✨</span>
+                        <span class="logo-text">ELITE SHINE</span>
+                    </div>
+                    <p>Lahore's most trusted premium car detailing service since 2018.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#basic">Basic Detail</a></li>
+                        <li><a href="services.html#premium">Premium Detail</a></li>
+                        <li><a href="services.html#elite">Elite Detail</a></li>
+                        <li><a href="services.html#ceramic">Ceramic Coating</a></li>
+                        <li><a href="services.html#paint">Paint Correction</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>📍 DHA Phase 5, Lahore, Pakistan</li>
+                        <li>📞 +92 300 1234567</li>
+                        <li>✉️ info@eliteshine.pk</li>
+                        <li>🕐 Daily: 9 AM - 8 PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elite Shine. All rights reserved. | Premium Car Detailing Lahore</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

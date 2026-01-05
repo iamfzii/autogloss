@@ -1,0 +1,26 @@
+// Optimized icon exports to reduce bundle size
+export {
+  FaStar,
+  FaCheckCircle,
+  FaShieldAlt,
+  FaClock,
+  FaAward,
+  FaCar,
+  FaTools,
+  FaCouch,
+  FaTint,
+  FaUser,
+  FaPhone,
+  FaMapMarkerAlt,
+  FaCalendar,
+  FaWhatsapp,
+  FaFire,
+  FaFacebook,
+  FaInstagram,
+  FaEnvelope,
+  FaBars,
+  FaTimes,
+  FaChevronDown,
+  FaChevronLeft,
+  FaChevronRight
+} from 'react-icons/fa'

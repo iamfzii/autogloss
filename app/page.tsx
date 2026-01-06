@@ -10,11 +10,12 @@ import { OptimizedFadeIn, OptimizedScaleIn } from '@/components/OptimizedAnimati
 import { FaStar, FaCheckCircle, FaShieldAlt, FaClock, FaAward, FaCar, FaTools, FaCouch, FaTint, FaUser, FaPhone, FaMapMarkerAlt, FaCalendar, FaWhatsapp, FaFire, FaTimes, FaChevronLeft, FaChevronRight } from '@/lib/icons'
 import { useSmoothScroll } from '@/hooks/useSmoothScroll'
 import Portal from '@/components/Portal'
+import { blurDataURL } from '@/lib/placeholder-blur'
 
-// Lazy load non-critical components with loading optimization
+// Lazy load non-critical components with skeleton loading states (prevents CLS)
 const Footer = dynamic(() => import('@/components/Footer'), {
   ssr: true,
-  loading: () => null
+  loading: () => <div className="h-64 bg-gray-100 animate-pulse" aria-label="Loading footer" />
 })
 const CTASection = dynamic(() => import('@/components/CTASection'), {
   ssr: false,
@@ -310,16 +311,18 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="pt-20 pb-12 md:pt-28 md:pb-16 lg:pt-32 lg:pb-20 relative overflow-hidden min-h-screen flex items-center">
-        {/* Background Image with Overlay */}
+        {/* Background Image with Overlay - Optimized for LCP */}
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/autogloss.pk.jpg"
-            alt="AutoGloss Car Detailing"
+            alt="AutoGloss Car Detailing - Premium Mobile Service in Lahore"
             fill
             className="object-cover brightness-110"
             sizes="100vw"
             priority
-            quality={100}
+            quality={75}
+            placeholder="blur"
+            blurDataURL={blurDataURL.hero}
           />
           {/* Lighter Gradient Overlay for Text Readability */}
           <div className="absolute inset-0 bg-gradient-to-br from-primary-900/50 via-primary-800/45 to-primary-900/40"></div>
@@ -643,6 +646,9 @@ export default function Home() {
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-500"
                   sizes="(max-width: 768px) 100vw, 33vw"
+                  quality={75}
+                  placeholder="blur"
+                  blurDataURL={blurDataURL.transformation}
                 />
                 {/* Hover Overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300"></div>

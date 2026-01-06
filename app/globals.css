@@ -3,27 +3,7 @@
 @tailwind utilities;
 
 @layer base {
-  /* 120 FPS Base Optimizations */
-  * {
-    transition-duration: 150ms; /* Faster for 120fps */
-  }
-
-  /* GPU Acceleration */
-  html, body {
-    transform: translateZ(0);
-    -webkit-transform: translateZ(0);
-  }
-
-  /* Smart will-change */
-  a:hover, button:hover, [role="button"]:hover {
-    will-change: transform, opacity;
-  }
-
-  a:not(:hover), button:not(:hover), [role="button"]:not(:hover) {
-    will-change: auto;
-  }
-
-  /* CSS Containment for performance */
+  /* Performance: Use CSS containment for predictable performance */
   img, picture, video, canvas, svg {
     content-visibility: auto;
     contain: layout style paint;
@@ -41,23 +21,27 @@
     --foreground: 0 0% 11%;
   }
 
+  /* Global transitions - optimized for 120fps displays */
   * {
     transition-property: color, background-color, border-color, opacity, transform;
     transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-    transition-duration: 200ms;
+    transition-duration: 150ms;
   }
 
-  /* Performance optimizations */
+  /* Performance: Block-level images prevent CLS */
   img, picture, video, canvas, svg {
     display: block;
     max-width: 100%;
     height: auto;
   }
 
-  /* GPU acceleration for common elements */
-  a, button, [role="button"] {
+  /* Performance: Only apply GPU hints on interaction - prevents layer bloat */
+  a:hover, button:hover, [role="button"]:hover {
     will-change: transform;
-    backface-visibility: hidden;
+  }
+  
+  a:not(:hover), button:not(:hover), [role="button"]:not(:hover) {
+    will-change: auto;
   }
 
   body {

@@ -12,6 +12,14 @@ export const metadata: Metadata = {
   title: 'About AutoGloss - Premium Car Detailing Experts in Lahore',
   description: 'Learn about AutoGloss, Lahore\'s premier car detailing service. 5+ years of excellence, 500+ satisfied customers, and a commitment to perfection.',
   keywords: 'about autogloss, car detailing lahore, professional detailers, car care experts lahore',
+  alternates: {
+    canonical: 'https://autogloss.pk/about',
+  },
+  openGraph: {
+    title: 'About AutoGloss - Car Detailing Experts in Lahore',
+    description: '5+ years of excellence, 500+ satisfied customers. Learn about Lahore\'s premier car detailing service.',
+    url: 'https://autogloss.pk/about',
+  },
 }
 
 export default function AboutPage() {

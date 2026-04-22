@@ -9,41 +9,63 @@ const Footer = dynamic(() => import('@/components/Footer'), { ssr: true, loading
 const CTASection = dynamic(() => import('@/components/CTASection'), { ssr: false, loading: () => null })
 
 export const metadata: Metadata = {
-  title: '3-Step Car Detailing Service - Rs. 5,000 - AutoGloss Lahore',
-  description: 'Professional 3-Step Car Detailing in Lahore. Exterior wash, interior deep clean, engine bay detailing, exterior polish & more. Only Rs. 5,000. Book now!',
-  keywords: 'car detailing lahore, 3 step detailing, paint correction lahore, interior cleaning, engine bay cleaning',
+  title: 'Signature Detail - Rs. 5,999 | Most Booked Package - AutoGloss Lahore',
+  description: 'Our most popular car detailing package in Lahore. Deep exterior wash, interior deep cleaning, engine bay cleaning, single-stage polish & tire restoration. Only Rs. 5,999. Book now!',
+  keywords: 'car detailing lahore, signature detail, paint correction lahore, interior cleaning, engine bay cleaning, best car detailing',
+  alternates: {
+    canonical: 'https://autogloss.pk/services/car-detailing',
+  },
+  openGraph: {
+    title: 'Signature Detail - Rs. 5,999 | Most Booked | AutoGloss Lahore',
+    description: 'Most popular car detailing package. Deep wash, interior cleaning, engine bay, polish & tire restoration. Rs. 5,999.',
+    url: 'https://autogloss.pk/services/car-detailing',
+  },
 }
 
 export default function CarDetailingPage() {
   const features = [
-    "Exterior Wash & Dry",
-    "Interior Deep Clean",
-    "Engine Bay & Detailing",
-    "Door Jambs & Hidden Spots Cleaning",
-    "Exterior Polish (Swirl Removal)",
-    "Leather Cleaning & Conditioning"
+    "Deep exterior wash",
+    "Interior deep cleaning",
+    "Engine bay cleaning",
+    "Single-stage polish (shine boost)",
+    "Tire + trim restoration",
+    "Door jambs & hidden spots cleaning"
   ]
 
   const process = [
     {
       step: "1",
-      title: "Exterior Wash & Dry",
-      desc: "Complete hand wash with premium foam, followed by thorough drying to prevent water spots"
+      title: "Deep Exterior Wash",
+      desc: "Complete hand wash with premium foam from Meguiar's & Sonax, followed by thorough drying to prevent water spots"
     },
     {
       step: "2",
       title: "Interior Deep Clean",
-      desc: "Vacuum, shampoo seats, dashboard cleaning, and leather conditioning for a fresh cabin"
+      desc: "Vacuum, deep clean seats & carpets, dashboard treatment, and leather conditioning for a fresh cabin"
     },
     {
       step: "3",
-      title: "Finishing Touches",
-      desc: "Engine bay detailing, door jambs cleaning, and professional exterior polish for swirl removal"
+      title: "Polish & Finishing",
+      desc: "Engine bay cleaning, single-stage polish for shine boost, tire + trim restoration for that showroom look"
     }
   ]
 
   return (
     <div className="min-h-screen bg-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        '@context': 'https://schema.org', '@type': 'Service', name: 'Signature Detail', description: 'Most booked car detailing package in Lahore. Deep exterior wash, interior deep cleaning, engine bay cleaning, single-stage polish & tire restoration. Rs. 5,999.',
+        provider: { '@type': 'LocalBusiness', name: 'AutoGloss', '@id': 'https://autogloss.pk/#business' },
+        areaServed: { '@type': 'City', name: 'Lahore' },
+        offers: { '@type': 'Offer', price: '5999', priceCurrency: 'PKR', availability: 'https://schema.org/InStock' },
+      }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://autogloss.pk' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://autogloss.pk/#services' },
+          { '@type': 'ListItem', position: 3, name: 'Signature Detail', item: 'https://autogloss.pk/services/car-detailing' },
+        ]
+      }) }} />
       <Navbar forceScrolled={true} />
 
       {/* Hero Section */}
@@ -51,17 +73,17 @@ export default function CarDetailingPage() {
         <div className="container-apple">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6 animate-fade-up duration-500">
-              <div className="inline-flex items-center space-x-2 bg-accent-100 border border-accent-300 px-4 py-2 rounded-full">
-                <FaStar className="text-accent-600" />
-                <span className="text-accent-800 font-semibold text-sm">Professional 3-Step Process</span>
+              <div className="inline-flex items-center space-x-2 bg-red-100 border border-red-300 px-4 py-2 rounded-full">
+                <span className="text-red-600 text-sm">🔥</span>
+                <span className="text-red-800 font-semibold text-sm">MOST BOOKED Package</span>
               </div>
 
               <h1 className="text-5xl md:text-6xl font-bold text-gray-900 leading-tight animate-fade-up duration-500">
-                3-Step Car <span className="bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent">Detailing</span>
+                Signature <span className="bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent">Detail</span>
               </h1>
 
               <p className="text-xl text-gray-600 leading-relaxed">
-                Complete vehicle transformation with our proven 3-step process. From exterior wash to interior deep clean and professional exterior polish - we cover it all.
+                Our most popular package — complete vehicle transformation with deep cleaning, paint correction, and professional finishing. 60-70% of our customers choose this one.
               </p>
 
               <div className="flex flex-wrap gap-6 text-sm">
@@ -76,22 +98,24 @@ export default function CarDetailingPage() {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                <Link href="/booking" className="btn-primary text-center">
-                  Book Now
-                </Link>
-                <a href="https://wa.me/923211193183" className="btn-secondary text-center flex items-center justify-center space-x-2">
+                <a href="https://wa.me/923211193183?text=Hi! I'd like to book the Signature Detail package (Rs. 5,999)" className="btn-primary text-center flex items-center justify-center space-x-2">
                   <FaWhatsapp className="text-xl" />
-                  <span>WhatsApp Us</span>
+                  <span>Book on WhatsApp</span>
+                </a>
+                <a href="tel:+923211193183" className="btn-secondary text-center">
+                  Call: 0321-1193183
                 </a>
               </div>
             </div>
 
             {/* Pricing Card */}
-            <div className="bg-white rounded-2xl shadow-2xl p-8 space-y-6 border-4 border-primary-600 animate-fade-up duration-500">
-              <div className="text-center border-b border-gray-200 pb-6">
-                <p className="text-gray-600 mb-2">Fixed Price Package</p>
-                <p className="text-6xl font-bold text-primary-700">Rs. 5,000</p>
-                <p className="text-gray-500 mt-2">Complete 3-Step Detailing</p>
+            <div className="bg-white rounded-2xl shadow-2xl p-8 space-y-6 border-4 border-primary-600 animate-fade-up duration-500 relative">
+              <div className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1.5 bg-gradient-to-r from-red-500 to-orange-500 rounded-full text-white text-xs font-bold shadow-lg">
+                🔥 MOST BOOKED
+              </div>
+              <div className="text-center border-b border-gray-200 pb-6 pt-2">
+                <p className="text-6xl font-bold text-primary-700">Rs. 5,999</p>
+                <p className="text-gray-500 mt-2">Complete Signature Detail</p>
               </div>
 
               <div className="space-y-4">
@@ -106,9 +130,16 @@ export default function CarDetailingPage() {
                 </ul>
               </div>
 
-              <Link href="/booking" className="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 text-white py-4 rounded-lg font-bold text-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300">
-                Book This Service
-              </Link>
+              <a href="https://wa.me/923211193183?text=Hi! I'd like to book the Signature Detail package (Rs. 5,999)" className="block w-full text-center bg-gradient-to-r from-[#25D366] to-[#20BA59] text-white py-4 rounded-lg font-bold text-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300">
+                <span className="flex items-center justify-center gap-2">
+                  <FaWhatsapp className="text-2xl" />
+                  Book This Package
+                </span>
+              </a>
+
+              <p className="text-center text-xs text-gray-500">
+                💡 Upgrade to <Link href="/services/glass-coating" className="text-purple-600 font-bold hover:underline">Premium Detail (Rs. 8,999)</Link> for compound polish + interior shampoo
+              </p>
             </div>
           </div>
         </div>
@@ -118,7 +149,7 @@ export default function CarDetailingPage() {
       <section className="py-20 bg-white">
         <div className="container-apple">
           <div className="text-center mb-16 animate-fade-up duration-500">
-            <h2 className="section-heading">What&apos;s Included in 3-Step Detailing</h2>
+            <h2 className="section-heading">What&apos;s Included in Signature Detail</h2>
             <p className="text-xl text-gray-600">Everything your car needs for a complete transformation</p>
           </div>
 
@@ -133,12 +164,12 @@ export default function CarDetailingPage() {
         </div>
       </section>
 
-      {/* 3-Step Process */}
+      {/* Our Process */}
       <section className="py-20 bg-gray-50">
         <div className="container-apple">
           <div className="text-center mb-16 animate-fade-up duration-500">
-            <h2 className="section-heading">Our 3-Step Detailing Process</h2>
-            <p className="text-xl text-gray-600">Professional system, proven results</p>
+            <h2 className="section-heading">Our Signature Detail Process</h2>
+            <p className="text-xl text-gray-600">Professional system using Soft99, Meguiar&apos;s & Sonax products</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8 animate-fade-up duration-500">
@@ -155,150 +186,21 @@ export default function CarDetailingPage() {
         </div>
       </section>
 
-      {/* Addon Services */}
-      <section className="py-20 bg-white">
-        <div className="container-apple">
-          <div className="text-center mb-16 animate-fade-up duration-500">
-            <div className="inline-block px-4 py-2 bg-gradient-to-r from-accent-100 to-primary-100 rounded-full mb-3">
-              <span className="text-sm font-bold text-primary-900">Addon Services</span>
-            </div>
-            <h2 className="section-heading">Enhance Your Detailing Package</h2>
-            <p className="text-xl text-gray-600">Add these professional services for just Rs. 2,000 each</p>
-          </div>
-
-          {/* Mobile: Horizontal Scroll */}
-          <div className="md:hidden -mx-4 sm:-mx-6 animate-fade-up duration-500">
-            <div className="flex gap-4 overflow-x-auto pb-6 snap-x snap-mandatory scrollbar-hide px-4 sm:px-6">
-              {[
-                {
-                  name: "HeadLight Restoration",
-                  description: "Professional restoration to remove yellowing and cloudiness, improving visibility and appearance",
-                  icon: "💡",
-                  benefits: ["Improves night visibility", "Removes UV damage", "Like-new appearance"]
-                },
-                {
-                  name: "Trim Restoration",
-                  description: "Restore faded plastic trims to their original black finish with long-lasting protection",
-                  icon: "✨",
-                  benefits: ["Restores black color", "UV protection", "Prevents fading"]
-                },
-                {
-                  name: "Fabric & Carpet Cleaning",
-                  description: "Deep cleaning and stain removal for all fabric surfaces including seats and carpets",
-                  icon: "🧼",
-                  benefits: ["Removes tough stains", "Eliminates odors", "Sanitizes fabric"]
-                }
-              ].map((addon, index) => (
-                <div
-                  key={index}
-                  className="bg-gradient-to-br from-primary-50 to-blue-50 rounded-2xl shadow-lg p-6 border-2 border-primary-200 flex-shrink-0 w-[280px] snap-center"
-                >
-                  <div className="text-center mb-4">
-                    <div className="text-5xl mb-3">{addon.icon}</div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">{addon.name}</h3>
-                    <p className="text-sm text-gray-600 leading-relaxed mb-4">{addon.description}</p>
-                  </div>
-
-                  <div className="space-y-2 mb-4">
-                    {addon.benefits.map((benefit, idx) => (
-                      <div key={idx} className="flex items-center space-x-2 text-sm text-gray-700">
-                        <FaCheckCircle className="text-green-600 flex-shrink-0" />
-                        <span>{benefit}</span>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="pt-4 border-t border-primary-300 text-center">
-                    <p className="text-3xl font-bold text-primary-700">Rs. 2,000</p>
-                    <p className="text-xs text-gray-500 mt-1">Add to your package</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-            <div className="flex justify-center gap-2 mt-4">
-              {[1, 2, 3].map((index) => (
-                <div key={index} className="w-2 h-2 rounded-full bg-primary-400"></div>
-              ))}
-            </div>
-          </div>
-
-          {/* Desktop: Grid */}
-          <div className="hidden md:grid md:grid-cols-3 gap-8 max-w-5xl mx-auto animate-fade-up duration-500">
-            {[
-              {
-                name: "HeadLight Restoration",
-                description: "Professional restoration to remove yellowing and cloudiness, improving visibility and appearance",
-                icon: "💡",
-                benefits: ["Improves night visibility", "Removes UV damage", "Like-new appearance"]
-              },
-              {
-                name: "Trim Restoration",
-                description: "Restore faded plastic trims to their original black finish with long-lasting protection",
-                icon: "✨",
-                benefits: ["Restores black color", "UV protection", "Prevents fading"]
-              },
-              {
-                name: "Fabric & Carpet Cleaning",
-                description: "Deep cleaning and stain removal for all fabric surfaces including seats and carpets",
-                icon: "🧼",
-                benefits: ["Removes tough stains", "Eliminates odors", "Sanitizes fabric"]
-              }
-            ].map((addon, index) => (
-              <div
-                key={index}
-                className="bg-gradient-to-br from-primary-50 to-blue-50 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 border-2 border-primary-200 hover:border-primary-400 hover:-translate-y-1"
-              >
-                <div className="text-center mb-4">
-                  <div className="text-5xl mb-3">{addon.icon}</div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">{addon.name}</h3>
-                  <p className="text-sm text-gray-600 leading-relaxed mb-4">{addon.description}</p>
-                </div>
-
-                <div className="space-y-2 mb-4">
-                  {addon.benefits.map((benefit, idx) => (
-                    <div key={idx} className="flex items-center space-x-2 text-sm text-gray-700">
-                      <FaCheckCircle className="text-green-600 flex-shrink-0" />
-                      <span>{benefit}</span>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="pt-4 border-t border-primary-300 text-center">
-                  <p className="text-3xl font-bold text-primary-700">Rs. 2,000</p>
-                  <p className="text-xs text-gray-500 mt-1">Add to your package</p>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="text-center mt-12">
-            <p className="text-gray-600 mb-4 text-lg">Want to add these to your booking?</p>
-            <a
-              href="https://wa.me/923211193183"
-              className="inline-flex items-center gap-2 bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white px-8 py-4 rounded-xl font-bold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
-            >
-              <FaWhatsapp className="text-2xl" />
-              <span>Book with Addons</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* Why Choose 3-Step */}
+      {/* Why Choose Signature Detail */}
       <section className="py-20 bg-gradient-to-br from-primary-600 to-primary-800 text-white">
         <div className="container-apple">
           <div className="text-center mb-16 animate-fade-up duration-500">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">Why Choose 3-Step Car Detailing?</h2>
-            <p className="text-xl text-primary-100">The AutoGloss difference</p>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4">Why 60-70% Customers Choose Signature Detail</h2>
+            <p className="text-xl text-primary-100">The perfect balance of value and results</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8 animate-fade-up duration-500">
             {[
               { title: "Complete Coverage", desc: "Every part of your car gets professional attention" },
-              { title: "Exterior Polish", desc: "Remove swirls and restore your paint's shine" },
-              { title: "Engine Bay Detailing", desc: "Clean engine bay for better performance" },
-              { title: "Leather Care", desc: "Professional cleaning and conditioning" },
-              { title: "Fixed Price", desc: "Rs. 5,000 - No hidden charges" },
+              { title: "Shine Boost Polish", desc: "Single-stage polish to remove light swirls and restore paint depth" },
+              { title: "Engine Bay Cleaning", desc: "Professional engine bay detailing for a clean, well-maintained look" },
+              { title: "Premium Products", desc: "We use Soft99, Meguiar's & Sonax — no cheap alternatives" },
+              { title: "Doorstep Service", desc: "We come to your home or office anywhere in Lahore" },
               { title: "Satisfaction Guaranteed", desc: "We ensure you're 100% happy with the results" }
             ].map((item, index) => (
               <div key={index} className="bg-white/10 backdrop-blur-sm rounded-xl p-6 hover:bg-white/20 transition-all duration-300">

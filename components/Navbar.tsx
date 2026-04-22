@@ -54,10 +54,10 @@ export default function Navbar({ forceScrolled = false }: NavbarProps) {
   }, [])
 
   const services = [
-    { name: '3-Step Car Detailing', href: '/services/car-detailing', price: '5,000 PKR' },
-    { name: '3-Step Compound Polish', href: '/services/general-service', price: '3,500 PKR' },
-    { name: 'Ceramic Coating', href: '/services/ceramic-coating', price: 'Get Quote' },
-    { name: 'Glass Coating', href: '/services/glass-coating', price: 'Get Quote' },
+    { name: 'Basic Refresh', href: '/services/general-service', price: 'Rs. 2,999' },
+    { name: 'Signature Detail', href: '/services/car-detailing', price: 'Rs. 5,999' },
+    { name: 'Premium Detail', href: '/services/glass-coating', price: 'Rs. 8,999' },
+    { name: 'Ceramic Protection', href: '/services/ceramic-coating', price: 'Rs. 14,999+' },
   ]
 
   return (

@@ -10,6 +10,10 @@ Disallow: /admin/
 # Sitemap location
 Sitemap: https://autogloss.pk/sitemap.xml
 
+# LLMs.txt for AI crawlers
+# https://llmstxt.org/
+LLMs-Txt: https://autogloss.pk/llms.txt
+
 # Allow all major search engines
 User-agent: Googlebot
 Allow: /

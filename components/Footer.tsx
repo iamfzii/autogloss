@@ -6,8 +6,10 @@ import { FaFacebook, FaInstagram, FaWhatsapp, FaPhone, FaMapMarkerAlt, FaEnvelop
 
 export default function Footer() {
   const services = [
-    { name: '3-Step Car Detailing', href: '/services/car-detailing', price: '5,000 PKR' },
-    { name: '3-Step Compound Polish', href: '/services/general-service', price: '3,500 PKR' },
+    { name: 'Basic Refresh', href: '/services/general-service', price: '2,999 PKR' },
+    { name: 'Signature Detail', href: '/services/car-detailing', price: '5,999 PKR' },
+    { name: 'Premium Detail', href: '/services/glass-coating', price: '8,999 PKR' },
+    { name: 'Ceramic Protection', href: '/services/ceramic-coating', price: '14,999+ PKR' },
   ]
 
   return (
@@ -29,11 +31,11 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-primary-600 leading-relaxed text-center md:text-left">
-              Lahore's premier car detailing service. We bring shine, protection, and perfection to your vehicle.
+              Premium car detailing at your doorstep — without premium prices. Serving all major areas of Lahore.
             </p>
             <div className="flex space-x-3 justify-center md:justify-start">
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/autogloss"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-primary-100 hover:bg-primary-200 p-3 rounded-xl transition-all duration-300 transform hover:scale-110"
@@ -41,7 +43,7 @@ export default function Footer() {
                 <FaFacebook className="text-xl text-primary-700" />
               </a>
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/autogloss"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-primary-100 hover:bg-primary-200 p-3 rounded-xl transition-all duration-300 transform hover:scale-110"
@@ -83,7 +85,7 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start space-x-3 text-primary-600 justify-center md:justify-start">
                 <FaMapMarkerAlt className="text-primary-500 mt-1 flex-shrink-0" />
-                <span className="text-sm">DHA Phase 5, Lahore, Pakistan</span>
+                <span className="text-sm">Mobile Doorstep Service — All Lahore</span>
               </li>
               <li className="flex items-center space-x-3 text-primary-600 justify-center md:justify-start">
                 <FaPhone className="text-primary-500 flex-shrink-0" />

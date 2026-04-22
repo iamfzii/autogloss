@@ -19,7 +19,7 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
           description: 'Premium car detailing and maintenance services in Lahore, Pakistan',
           address: {
             '@type': 'PostalAddress',
-            streetAddress: 'DHA Phase 5',
+            streetAddress: 'Mobile Doorstep Service',
             addressLocality: 'Lahore',
             addressRegion: 'Punjab',
             addressCountry: 'PK',
@@ -54,7 +54,7 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
           email: 'info@autogloss.pk',
           address: {
             '@type': 'PostalAddress',
-            streetAddress: 'DHA Phase 5',
+            streetAddress: 'Mobile Doorstep Service - All Lahore',
             addressLocality: 'Lahore',
             addressRegion: 'Punjab',
             postalCode: '54000',
@@ -66,7 +66,7 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
             longitude: 74.4084,
           },
           url: 'https://autogloss.pk',
-          priceRange: 'Rs. 3,500 - Rs. 10,000',
+          priceRange: 'Rs. 2,999 - Rs. 18,999',
           currenciesAccepted: 'PKR',
           paymentAccepted: ['Cash', 'Bank Transfer', 'JazzCash', 'EasyPaisa', 'Credit Card', 'Debit Card'],
           openingHoursSpecification: [
@@ -120,8 +120,8 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
                 '@type': 'Offer',
                 itemOffered: {
                   '@type': 'Service',
-                  name: '3-Step Car Detailing',
-                  description: 'Complete transformation with our proven 3-step process including exterior wash & dry, interior deep clean, engine bay detailing, and paint correction',
+                  name: 'Basic Refresh',
+                  description: 'Quick professional refresh including exterior wash + wax, interior vacuum + wipe, tire shine, and dashboard polish',
                   provider: {
                     '@type': 'LocalBusiness',
                     name: 'AutoGloss'
@@ -131,25 +131,53 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
                     '@type': 'ServiceChannel',
                     serviceLocation: {
                       '@type': 'Place',
-                      name: 'Mobile Service - We Come To You'
+                      name: 'Mobile Doorstep Service - We Come To You'
                     }
                   }
                 },
-                price: '5000',
+                price: '2999',
                 priceCurrency: 'PKR'
               },
               {
                 '@type': 'Offer',
                 itemOffered: {
                   '@type': 'Service',
-                  name: '3-Step Compound Polish',
-                  description: 'Professional paint restoration system with cutting, polishing, finishing for mirror gloss shine',
+                  name: 'Signature Detail',
+                  description: 'Most booked package: Deep exterior wash, interior deep cleaning, engine bay cleaning, single-stage polish, and tire + trim restoration',
                   provider: {
                     '@type': 'LocalBusiness',
                     name: 'AutoGloss'
                   }
                 },
-                price: '3500',
+                price: '5999',
+                priceCurrency: 'PKR'
+              },
+              {
+                '@type': 'Offer',
+                itemOffered: {
+                  '@type': 'Service',
+                  name: 'Premium Detail',
+                  description: 'Everything in Signature Detail plus 2-3 step compound polish, swirl removal, interior shampoo, and plastic restoration',
+                  provider: {
+                    '@type': 'LocalBusiness',
+                    name: 'AutoGloss'
+                  }
+                },
+                price: '8999',
+                priceCurrency: 'PKR'
+              },
+              {
+                '@type': 'Offer',
+                itemOffered: {
+                  '@type': 'Service',
+                  name: 'Ceramic Protection Package',
+                  description: 'Full premium detailing, paint correction, 1-year ceramic coating, glass coating, and hydrophobic finish with 1-year shine guarantee',
+                  provider: {
+                    '@type': 'LocalBusiness',
+                    name: 'AutoGloss'
+                  }
+                },
+                price: '14999',
                 priceCurrency: 'PKR'
               }
             ],
@@ -260,7 +288,7 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
               name: 'How much does car detailing cost in Lahore?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'AutoGloss offers transparent pricing: 3-Step Car Detailing package is Rs. 5,000 and 3-Step Compound Polish is Rs. 3,500. We also offer addon services like HeadLight Restoration, Trim Restoration, and Fabric & Carpet Cleaning for Rs. 1,000 each. All prices are fixed with no hidden charges.'
+                text: 'AutoGloss offers transparent pricing with 4 packages: Basic Refresh (Rs. 2,999), Signature Detail (Rs. 5,999 - most booked), Premium Detail (Rs. 8,999), and Ceramic Protection (Rs. 14,999-18,999 with 1-year guarantee). We also offer add-on services like Headlight Restoration (Rs. 1,500), Seat Shampoo (Rs. 2,000), Engine Detailing (Rs. 1,500), Trim Restoration (Rs. 1,500), and Glass Coating (Rs. 2,000). Bundle deal: Any 2 add-ons for Rs. 2,500.'
               }
             },
             {
@@ -284,7 +312,7 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
               name: 'What products do you use for car detailing?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'We use only premium, eco-friendly detailing products that are safe for your car\'s paint, interior, and the environment. No harsh chemicals that could damage your vehicle. All our products are professionally selected for their quality and effectiveness.'
+                text: 'We use only world-class detailing products from Soft99 (Japan), Meguiar\'s (USA), and Sonax (Germany). These are professional-grade brands used by detailing experts worldwide. No cheap alternatives that could damage your vehicle. Our products deliver superior results while being safe for your car\'s paint, interior, and the environment.'
               }
             },
             {
@@ -351,7 +379,7 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
             url: 'https://autogloss.pk/services/car-detailing',
             priceCurrency: 'PKR',
             price: data?.price || '5000',
-            priceValidUntil: '2025-12-31',
+            priceValidUntil: '2026-12-31',
             availability: 'https://schema.org/InStock',
             seller: {
               '@type': 'Organization',
@@ -377,7 +405,7 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
       id={`structured-data-${type}`}
       type="application/ld+json"
       dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-      strategy="afterInteractive"
+      strategy="beforeInteractive"
     />
   )
 }

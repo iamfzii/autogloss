@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     default: 'AutoGloss - Premium Car Detailing Services in Lahore | Mobile Service',
     template: '%s | AutoGloss Car Detailing Lahore',
   },
-  description: 'AutoGloss is the #1 rated car detailing service in Lahore, Pakistan. We offer premium mobile car detailing including 3-step car detailing (Rs. 5,000), compound polish (Rs. 3,500), paint correction, ceramic coating, interior cleaning & engine bay detailing. Serving DHA, Gulberg, Johar Town, Model Town & all major areas. ⭐ 4.9★ Rating | 500+ Happy Customers | 100% Satisfaction Guaranteed | Book Now: 0321-1193183',
+  description: 'AutoGloss is the #1 rated mobile car detailing service in Lahore, Pakistan. Premium doorstep detailing packages: Basic Refresh (Rs. 2,999), Signature Detail (Rs. 5,999), Premium Detail (Rs. 8,999) & Ceramic Protection (Rs. 14,999+). Using Soft99, Meguiar\'s & Sonax products. Serving all Lahore — DHA, Gulberg, Johar Town, Model Town & more. ⭐ 4.9★ Rating | 500+ Happy Customers | 100% Satisfaction Guaranteed | Book: 0321-1193183',
   keywords: ['car detailing lahore', 'car detailing in lahore', 'best car detailing lahore', 'mobile car detailing lahore', 'car wash lahore', 'auto detailing pakistan', 'car detailing dha lahore', 'car detailing gulberg', 'car detailing johar town', 'interior car cleaning lahore', 'car deep wash lahore', 'car service lahore', 'ceramic coating lahore', 'paint correction lahore', 'compound polish lahore', 'headlight restoration lahore', 'engine bay detailing lahore', 'car interior cleaning lahore', 'professional car wash lahore', 'AutoGloss', 'car detailing near me', 'affordable car detailing lahore', 'luxury car detailing lahore', 'car detailing packages lahore', 'car polishing lahore'],
   authors: [{ name: 'AutoGloss' }],
   creator: 'AutoGloss',
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     url: 'https://autogloss.pk',
     siteName: 'AutoGloss Car Detailing Lahore',
     title: 'AutoGloss - #1 Car Detailing in Lahore | Mobile Service | 4.9★ Rating',
-    description: 'Transform your car with AutoGloss - Lahore\'s #1 rated mobile car detailing service. Professional 3-step detailing, compound polish, paint correction & interior cleaning. Serving DHA, Gulberg, Johar Town & all Lahore. Rs. 3,500-5,000 | 500+ Happy Customers | Book Now!',
+    description: 'Premium car detailing at your doorstep — without premium prices. 4 packages from Rs. 2,999 to Rs. 18,999. Signature Detail (Rs. 5,999) most booked. Ceramic Protection with 1-year guarantee. Serving all Lahore. 500+ Happy Customers | Book Now!',
     images: [
       {
         url: '/images/autogloss.pk.jpg',
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'AutoGloss - Premium Car Detailing in Lahore',
-    description: 'Expert car detailing services in Lahore. Mobile service across DHA, Gulberg, Johar Town & more. 4.9★ Rating | 500+ Customers',
+    description: 'Premium mobile car detailing in Lahore. Packages from Rs. 2,999. Doorstep service across all Lahore. 4.9★ Rating | 500+ Customers',
     images: ['/images/autogloss.pk.jpg'],
     creator: '@AutoGlossPK',
   },
@@ -80,7 +80,8 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    google: 'YOUR_GOOGLE_VERIFICATION_CODE',
+    // Add your real Google Search Console verification code here
+    // google: 'YOUR_REAL_GOOGLE_VERIFICATION_CODE',
   },
   icons: {
     icon: [
@@ -104,7 +105,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${poppins.variable}`}>
+    <html lang="en" dir="ltr" className={`${inter.variable} ${poppins.variable}`}>
       <head>
         {/* Resource hints for faster external connections */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />

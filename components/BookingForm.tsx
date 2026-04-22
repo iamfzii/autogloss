@@ -7,7 +7,6 @@ import FadeInView from '@/components/FadeInView'
 interface FormData {
   service: string
   vehicleType: string
-  addons: string[]
   name: string
   phone: string
   email: string
@@ -27,7 +26,6 @@ export default function BookingForm({ services }: { services: Service[] }) {
   const [formData, setFormData] = useState<FormData>({
     service: '',
     vehicleType: '',
-    addons: [],
     name: '',
     phone: '',
     email: '',
@@ -48,20 +46,7 @@ export default function BookingForm({ services }: { services: Service[] }) {
     '2:00 PM', '3:00 PM', '4:00 PM', '5:00 PM'
   ]
 
-  const addonServices = [
-    { name: 'HeadLight Restoration', price: 'Rs. 2,000' },
-    { name: 'Trim Restoration', price: 'Rs. 2,000' },
-    { name: 'Fabric & Carpet Cleaning', price: 'Rs. 2,000' }
-  ]
 
-  const toggleAddon = (addonName: string) => {
-    setFormData(prev => ({
-      ...prev,
-      addons: prev.addons.includes(addonName)
-        ? prev.addons.filter(a => a !== addonName)
-        : [...prev.addons, addonName]
-    }))
-  }
   const handleNext = () => {
     const currentErrors = validateCurrentStep()
     if (Object.keys(currentErrors).length === 0) {
@@ -159,8 +144,7 @@ export default function BookingForm({ services }: { services: Service[] }) {
         setIsSubmitted(true)
 
         // Prepare WhatsApp message
-        const addonsText = formData.addons.length > 0 ? `\nAddons: ${formData.addons.join(', ')}` : ''
-        const message = `Hi AutoGloss! I want to book:\n\nService: ${formData.service}${addonsText}\nVehicle: ${formData.vehicleType}\nName: ${formData.name}\nPhone: ${formData.phone}${formData.email ? `\nEmail: ${formData.email}` : ''}\nAddress: ${formData.address}\nDate: ${formData.date}\nTime: ${formData.time}`
+        const message = `Hi AutoGloss! I want to book:\n\nService: ${formData.service}\nVehicle: ${formData.vehicleType}\nName: ${formData.name}\nPhone: ${formData.phone}${formData.email ? `\nEmail: ${formData.email}` : ''}\nAddress: ${formData.address}\nDate: ${formData.date}\nTime: ${formData.time}`
         const whatsappUrl = `https://wa.me/923211193183?text=${encodeURIComponent(message)}`
 
         // Open WhatsApp after a short delay
@@ -197,12 +181,7 @@ export default function BookingForm({ services }: { services: Service[] }) {
                 <span className="text-gray-600">Service:</span>
                 <span className="font-bold text-gray-900">{formData.service}</span>
               </div>
-              {formData.addons.length > 0 && (
-                <div className="flex justify-between">
-                  <span className="text-gray-600">Add-ons:</span>
-                  <span className="font-bold text-gray-900 text-right">{formData.addons.join(', ')}</span>
-                </div>
-              )}
+
               <div className="flex justify-between">
                 <span className="text-gray-600">Date:</span>
                 <span className="font-bold text-gray-900">{formData.date}</span>
@@ -301,37 +280,7 @@ export default function BookingForm({ services }: { services: Service[] }) {
               </div>
             )}
 
-            {/* Addon Services - Tag Style */}
-            {
-              formData.service && formData.vehicleType && (
-                <div className="space-y-2 animate-fade-up">
-                  <label className="text-xs font-semibold text-dark-50 block">Add-on Services <span className="text-dark-400 font-normal">(Optional)</span></label>
-                  <div className="flex flex-wrap gap-2">
-                    {addonServices.map((addon) => (
-                      <button
-                        key={addon.name}
-                        onClick={() => toggleAddon(addon.name)}
-                        className={`px-3 py-1.5 rounded-full border-2 text-xs font-semibold transition-all duration-200 flex items-center gap-1.5 ${formData.addons.includes(addon.name)
-                          ? 'border-accent-500 bg-accent-50 text-accent-700 shadow-sm'
-                          : 'border-dark-200 text-dark-400 hover:border-accent-300 hover:text-accent-600'
-                          }`}
-                      >
-                        {formData.addons.includes(addon.name) && (
-                          <FaCheckCircle className="text-accent-500 text-xs" />
-                        )}
-                        <span>{addon.name}</span>
-                        <span className="text-dark-400">+{addon.price}</span>
-                      </button>
-                    ))}
-                  </div>
-                  {formData.addons.length > 0 && (
-                    <p className="text-xs text-accent-600 font-medium">
-                      {formData.addons.length} addon{formData.addons.length > 1 ? 's' : ''} selected
-                    </p>
-                  )}
-                </div>
-              )
-            }
+
           </div>
         )
         }

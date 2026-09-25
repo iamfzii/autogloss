@@ -414,7 +414,7 @@ export default function HomeClient() {
                 {/* CTA Buttons - WhatsApp Dominant */}
                 <div className="flex flex-col gap-3 pt-4">
                   <a
-                    href="https://wa.me/923211193183"
+                    href={`https://wa.me/923211193183?text=${encodeURIComponent("Hi AutoGloss! I'd like to book car detailing at my place. My area in Lahore is: ")}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-[#25D366] to-[#20BA59] hover:from-[#20BA59] hover:to-[#1BA84E] text-white px-8 py-5 rounded-xl font-bold text-base md:text-lg shadow-2xl hover:shadow-[0_20px_50px_rgba(37,211,102,0.5)] hover:scale-105 transition-all duration-300 border-2 border-[#1BA84E] relative overflow-hidden group"

@@ -4,8 +4,8 @@ import { useEffect } from 'react'
 
 export function usePerformanceOptimizations() {
   useEffect(() => {
-    // Force GPU acceleration on body element
-    document.body.style.transform = 'translateZ(0)';
+    // Note: never put a transform on <body> — it breaks every position: fixed element
+    // (mobile menu button, sticky booking bar, notifications).
 
     // Debounce function
     const debounce = <T extends (...args: any[]) => any>(func: T, wait: number) => {

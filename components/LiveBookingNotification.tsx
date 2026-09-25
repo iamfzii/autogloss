@@ -66,7 +66,7 @@ export default function LiveBookingNotification() {
           animate={{ x: 0, opacity: 1 }}
           exit={{ x: -400, opacity: 0 }}
           transition={{ type: "spring", damping: 25, stiffness: 200 }}
-          className="fixed bottom-6 left-6 z-50 max-w-sm"
+          className="fixed bottom-20 md:bottom-6 left-4 md:left-6 right-4 md:right-auto z-50 max-w-sm"
         >
           <div className="bg-white rounded-xl shadow-2xl p-4 border-2 border-green-200">
             <div className="flex items-start gap-3">

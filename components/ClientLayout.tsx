@@ -4,6 +4,7 @@ import PageTransition from '@/components/PageTransition'
 import RouteProgressBar from '@/components/RouteProgressBar'
 import ViewTransitions from '@/components/ViewTransitions'
 import Analytics from '@/components/Analytics'
+import MobileStickyCTA from '@/components/MobileStickyCTA'
 import { usePerformanceOptimizations, useViewTransitions } from '@/hooks/usePerformanceOptimizations'
 
 export default function ClientLayout({
@@ -21,6 +22,7 @@ export default function ClientLayout({
       <PageTransition>
         {children}
       </PageTransition>
+      <MobileStickyCTA />
     </>
   )
 }

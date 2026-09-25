@@ -6,6 +6,7 @@ import Footer from '@/components/Footer'
 import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaWhatsapp, FaClock, FaFacebook, FaInstagram } from 'react-icons/fa'
 import { useState } from 'react'
 import FadeInView from '@/components/FadeInView'
+import { serviceAreas } from '@/lib/serviceAreas'
 
 export default function ContactClient() {
   const [formData, setFormData] = useState({
@@ -53,7 +54,7 @@ export default function ContactClient() {
     {
       icon: FaMapMarkerAlt,
       title: "Location",
-      detail: "DHA Phase 5, Lahore",
+      detail: "All areas of Lahore (we come to you)",
       link: "https://maps.google.com",
       color: "from-red-500 to-pink-600"
     }
@@ -335,8 +336,8 @@ export default function ContactClient() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeInView>
             <div className="text-center mb-8 md:mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3 md:mb-4">Visit Our Facility</h2>
-              <p className="text-base md:text-xl text-gray-600">Located in the heart of DHA Phase 5, Lahore</p>
+              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3 md:mb-4">Our Service Area</h2>
+              <p className="text-base md:text-xl text-gray-600">Mobile doorstep service — we come to your home or office anywhere in Lahore</p>
             </div>
           </FadeInView>
 
@@ -352,7 +353,7 @@ export default function ContactClient() {
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 className="w-full md:h-[450px]"
-                title="AutoGloss Car Detailing Location - DHA Phase 5, Lahore"
+                title="AutoGloss Mobile Car Detailing - Service Area Lahore"
               ></iframe>
             </div>
           </FadeInView>
@@ -367,8 +368,8 @@ export default function ContactClient() {
                     <FaMapMarkerAlt className="text-white text-lg md:text-xl" />
                   </div>
                   <div className="flex-1">
-                    <h4 className="font-bold text-gray-900 mb-2 text-base md:text-lg">Address</h4>
-                    <p className="text-gray-600 text-sm md:text-base leading-relaxed">DHA Phase 5, Lahore, Punjab, Pakistan</p>
+                    <h4 className="font-bold text-gray-900 mb-2 text-base md:text-lg">Service Area</h4>
+                    <p className="text-gray-600 text-sm md:text-base leading-relaxed">All areas of Lahore, Punjab, Pakistan — see the full list below</p>
                   </div>
                 </div>
 
@@ -378,12 +379,12 @@ export default function ContactClient() {
                     <FaWhatsapp className="text-white text-lg md:text-xl" />
                   </div>
                   <div className="flex-1">
-                    <h4 className="font-bold text-gray-900 mb-2 text-base md:text-lg">Get Directions</h4>
+                    <h4 className="font-bold text-gray-900 mb-2 text-base md:text-lg">Check Your Area</h4>
                     <a
-                      href="https://wa.me/923211193183?text=Hi!%20I%20need%20directions%20to%20your%20facility"
+                      href="https://wa.me/923211193183?text=Hi!%20Do%20you%20serve%20my%20area%20in%20Lahore%3F"
                       className="text-primary-600 hover:text-primary-800 font-medium text-sm md:text-base inline-flex items-center gap-1 active:scale-95 transition-transform"
                     >
-                      Request via WhatsApp
+                      Ask via WhatsApp
                       <span className="text-xs">→</span>
                     </a>
                   </div>
@@ -403,6 +404,22 @@ export default function ContactClient() {
                   </div>
                 </div>
               </div>
+            </div>
+          </FadeInView>
+
+          {/* Areas We Serve */}
+          <FadeInView delay={0.5}>
+            <div className="mt-6 md:mt-8 bg-white rounded-2xl p-6 md:p-8 shadow-lg border-2 border-gray-100">
+              <h3 className="font-bold text-gray-900 mb-4 text-lg md:text-xl text-center">Areas We Serve in Lahore</h3>
+              <ul className="flex flex-wrap justify-center gap-2">
+                {serviceAreas.map((area) => (
+                  <li key={area} className="inline-flex items-center gap-1.5 bg-gray-50 rounded-full px-3 py-1.5 border border-gray-200 text-sm text-gray-700">
+                    <FaMapMarkerAlt className="text-primary-600 text-xs" />
+                    {area}
+                  </li>
+                ))}
+              </ul>
+              <p className="text-center text-sm text-gray-500 mt-4">Don&apos;t see your area? We cover all of Lahore — just ask on WhatsApp.</p>
             </div>
           </FadeInView>
         </div>

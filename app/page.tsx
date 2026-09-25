@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import HomeClient from '@/components/HomeClient'
+import { serviceAreas } from '@/lib/serviceAreas'
 
 export const metadata: Metadata = {
   title: 'AutoGloss - Premium Car Detailing Services in Lahore | Mobile Service',
@@ -56,18 +57,7 @@ const localBusinessSchema = {
   ],
   aggregateRating: { '@type': 'AggregateRating', ratingValue: '4.9', reviewCount: '500', bestRating: '5', worstRating: '1' },
   areaServed: [{ '@type': 'City', name: 'Lahore', containedInPlace: { '@type': 'State', name: 'Punjab' } }],
-  serviceArea: [
-    { '@type': 'Place', name: 'DHA Phase 1-9, Lahore' },
-    { '@type': 'Place', name: 'Gulberg, Lahore' },
-    { '@type': 'Place', name: 'Johar Town, Lahore' },
-    { '@type': 'Place', name: 'Model Town, Lahore' },
-    { '@type': 'Place', name: 'Bahria Town, Lahore' },
-    { '@type': 'Place', name: 'Cantt, Lahore' },
-    { '@type': 'Place', name: 'Garden Town, Lahore' },
-    { '@type': 'Place', name: 'Faisal Town, Lahore' },
-    { '@type': 'Place', name: 'Wapda Town, Lahore' },
-    { '@type': 'Place', name: 'Cavalry Ground, Lahore' },
-  ],
+  serviceArea: serviceAreas.map((area) => ({ '@type': 'Place', name: `${area}, Lahore` })),
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Car Detailing Packages',
@@ -98,36 +88,6 @@ const faqSchema = {
   ]
 }
 
-const websiteSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  '@id': 'https://autogloss.pk/#website',
-  url: 'https://autogloss.pk',
-  name: 'AutoGloss - Car Detailing Lahore',
-  description: 'Premium Mobile Car Detailing Service in Lahore',
-  publisher: { '@id': 'https://autogloss.pk/#business' },
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: { '@type': 'EntryPoint', urlTemplate: 'https://autogloss.pk/search?q={search_term_string}' },
-    'query-input': 'required name=search_term_string'
-  },
-  inLanguage: 'en-PK'
-}
-
-const organizationSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  '@id': 'https://autogloss.pk/#organization',
-  name: 'AutoGloss',
-  alternateName: 'AutoGloss Car Detailing Lahore',
-  url: 'https://autogloss.pk',
-  logo: 'https://autogloss.pk/images/logo-autogloss.pk.png',
-  description: 'Premium car detailing and maintenance services in Lahore, Pakistan.',
-  address: { '@type': 'PostalAddress', streetAddress: 'Mobile Doorstep Service', addressLocality: 'Lahore', addressRegion: 'Punjab', addressCountry: 'PK' },
-  contactPoint: { '@type': 'ContactPoint', telephone: '+92-321-1193183', contactType: 'customer service', areaServed: 'PK', availableLanguage: ['en', 'ur'] },
-  sameAs: ['https://www.facebook.com/autogloss', 'https://www.instagram.com/autogloss', 'https://wa.me/923211193183'],
-}
-
 const reviewSchema = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
@@ -146,8 +106,6 @@ export default function HomePage() {
   return (
     <>
       {/* Server-rendered structured data — visible to ALL crawlers without JS execution */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }} />

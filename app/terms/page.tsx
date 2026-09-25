@@ -6,6 +6,9 @@ import Link from 'next/link'
 export const metadata: Metadata = {
   title: 'Terms of Service - AutoGloss Car Detailing Lahore',
   description: 'Read our terms and conditions for using AutoGloss car detailing services in Lahore.',
+  alternates: {
+    canonical: 'https://autogloss.pk/terms/',
+  },
   robots: {
     index: true,
     follow: true,
@@ -212,7 +215,7 @@ export default function TermsPage() {
                   <p><strong>Phone:</strong> <a href="tel:+923211193183" className="text-accent-400 hover:underline">0321-1193183</a></p>
                   <p><strong>Email:</strong> <a href="mailto:info@autogloss.pk" className="text-accent-400 hover:underline">info@autogloss.pk</a></p>
                   <p><strong>WhatsApp:</strong> <a href="https://wa.me/923211193183" className="text-accent-400 hover:underline">0321-1193183</a></p>
-                  <p><strong>Address:</strong> DHA Phase 5, Lahore, Pakistan</p>
+                  <p><strong>Service Area:</strong> Mobile doorstep service across all areas of Lahore, Pakistan</p>
                 </div>
               </section>
             </div>

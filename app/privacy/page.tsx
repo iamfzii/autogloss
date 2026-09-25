@@ -6,6 +6,9 @@ import Link from 'next/link'
 export const metadata: Metadata = {
   title: 'Privacy Policy - AutoGloss Car Detailing Lahore',
   description: 'Learn how AutoGloss protects your privacy and handles your personal information.',
+  alternates: {
+    canonical: 'https://autogloss.pk/privacy/',
+  },
   robots: {
     index: true,
     follow: true,
@@ -158,7 +161,7 @@ export default function PrivacyPage() {
                 <div className="space-y-2">
                   <p><strong>Phone:</strong> <a href="tel:+923211193183" className="text-accent-400 hover:underline">0321-1193183</a></p>
                   <p><strong>Email:</strong> <a href="mailto:info@autogloss.pk" className="text-accent-400 hover:underline">info@autogloss.pk</a></p>
-                  <p><strong>Address:</strong> DHA Phase 5, Lahore, Pakistan</p>
+                  <p><strong>Service Area:</strong> Mobile doorstep service across all areas of Lahore, Pakistan</p>
                 </div>
               </section>
             </div>

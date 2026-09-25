@@ -54,9 +54,9 @@ export default function Navbar({ forceScrolled = false }: NavbarProps) {
   }, [])
 
   const services = [
-    { name: 'Basic Refresh', href: '/services/general-service', price: 'Rs. 2,999' },
+    { name: 'Basic Refresh', href: '/services/car-wash-lahore', price: 'Rs. 2,999' },
     { name: 'Signature Detail', href: '/services/car-detailing', price: 'Rs. 5,999' },
-    { name: 'Premium Detail', href: '/services/glass-coating', price: 'Rs. 8,999' },
+    { name: 'Premium Detail', href: '/services/compound-polish-lahore', price: 'Rs. 8,999' },
     { name: 'Ceramic Protection', href: '/services/ceramic-coating', price: 'Rs. 14,999+' },
   ]
 

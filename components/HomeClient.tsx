@@ -11,6 +11,7 @@ import { FaStar, FaCheckCircle, FaShieldAlt, FaClock, FaAward, FaCar, FaTools, F
 import { useSmoothScroll } from '@/hooks/useSmoothScroll'
 import Portal from '@/components/Portal'
 import { blurDataURL } from '@/lib/placeholder-blur'
+import { serviceAreas } from '@/lib/serviceAreas'
 
 // Lazy load non-critical components with skeleton loading states (prevents CLS)
 const Footer = dynamic(() => import('@/components/Footer'), {
@@ -261,7 +262,7 @@ export default function HomeClient() {
         'Tire shine',
         'Dashboard polish'
       ],
-      href: '/services/general-service',
+      href: '/services/car-wash-lahore',
       position: 'Competes with cheap car washes — but looks way more professional'
     },
     {
@@ -305,7 +306,7 @@ export default function HomeClient() {
         'Interior shampoo (seats + carpets)',
         'Plastic restoration'
       ],
-      href: '/services/glass-coating',
+      href: '/services/compound-polish-lahore',
       position: 'Where your real margins shine'
     },
     {
@@ -1243,21 +1244,21 @@ export default function HomeClient() {
           <div className="text-center mb-8 md:mb-10 space-y-3 max-w-3xl mx-auto">
             <h2 className="subheading-apple">We Serve All Lahore</h2>
             <p className="text-lg text-primary-600">
-              Mobile doorstep detailing available across all major areas
+              Mobile doorstep detailing available across every area of Lahore
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-            {["DHA Phase 1-9", "Gulberg", "Johar Town", "Model Town", "Bahria Town", "Cantt", "Garden Town", "Faisal Town", "Wapda Town", "Cavalry Ground"].map((area, index) => (
-              <div
-                key={index}
-                className="bg-white rounded-xl p-4 text-center border-2 border-primary-100 hover:border-primary-400 hover:shadow-apple transition-all duration-300"
+          <ul className="flex flex-wrap justify-center gap-2 md:gap-3">
+            {serviceAreas.map((area) => (
+              <li
+                key={area}
+                className="inline-flex items-center gap-2 bg-white rounded-full px-4 py-2 border-2 border-primary-100 hover:border-primary-400 hover:shadow-apple transition-all duration-300"
               >
-                <FaMapMarkerAlt className="text-primary-600 mx-auto mb-2 text-lg" />
-                <p className="text-sm font-semibold text-primary-900">{area}</p>
-              </div>
+                <FaMapMarkerAlt className="text-primary-600 text-sm" />
+                <span className="text-sm font-semibold text-primary-900">{area}</span>
+              </li>
             ))}
-          </div>
+          </ul>
 
           <div className="text-center mt-12">
             <p className="text-primary-600 mb-4">Don&apos;t see your area? We cover many more locations!</p>

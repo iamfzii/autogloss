@@ -9,16 +9,16 @@ const Footer = dynamic(() => import('@/components/Footer'), { ssr: true, loading
 const CTASection = dynamic(() => import('@/components/CTASection'), { ssr: false, loading: () => null })
 
 export const metadata: Metadata = {
-    title: 'Ceramic Protection Package - Rs. 14,999–18,999 | 1-Year Guarantee - AutoGloss Lahore',
-    description: 'Premium Ceramic Protection Package in Lahore. Full premium detailing, paint correction, 1-year ceramic coating, glass coating & hydrophobic finish. Rs. 14,999–18,999. 1-Year Shine Guarantee!',
+    title: 'Ceramic Coating in Lahore – From Rs. 14,999 | AutoGloss',
+    description: 'Ceramic coating in Lahore at your doorstep — AutoGloss Ceramic Protection. Full premium detailing, paint correction, 1-year ceramic coating, glass coating & hydrophobic finish. Rs. 14,999–18,999. 1-Year Shine Guarantee!',
     keywords: 'ceramic coating lahore, car ceramic coating, paint protection lahore, 1 year coating, hydrophobic coating, ceramic protection package',
     alternates: {
-      canonical: 'https://autogloss.pk/services/ceramic-coating',
+      canonical: 'https://autogloss.pk/services/ceramic-coating/',
     },
     openGraph: {
-      title: 'Ceramic Protection - Rs. 14,999+ | 1-Year Guarantee | AutoGloss Lahore',
+      title: 'Ceramic Coating in Lahore – From Rs. 14,999 | AutoGloss',
       description: 'Ultimate paint protection. Full detailing, paint correction, 1-year ceramic coating, glass coating & hydrophobic finish. Rs. 14,999–18,999.',
-      url: 'https://autogloss.pk/services/ceramic-coating',
+      url: 'https://autogloss.pk/services/ceramic-coating/',
     },
 }
 
@@ -72,7 +72,7 @@ export default function CeramicProtectionPage() {
               itemListElement: [
                 { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://autogloss.pk' },
                 { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://autogloss.pk/#services' },
-                { '@type': 'ListItem', position: 3, name: 'Ceramic Protection', item: 'https://autogloss.pk/services/ceramic-coating' },
+                { '@type': 'ListItem', position: 3, name: 'Ceramic Protection', item: 'https://autogloss.pk/services/ceramic-coating/' },
               ]
             }) }} />
             <Navbar forceScrolled={true} />
@@ -89,6 +89,7 @@ export default function CeramicProtectionPage() {
 
                             <h1 className="text-5xl md:text-6xl font-bold text-gray-900 leading-tight animate-fade-up duration-500">
                                 Ceramic <span className="bg-gradient-to-r from-amber-500 to-amber-700 bg-clip-text text-transparent">Protection</span>
+                                <span className="block text-2xl md:text-3xl text-gray-600 font-semibold mt-3">Ceramic Coating in Lahore</span>
                             </h1>
 
                             <p className="text-xl text-gray-600 leading-relaxed">

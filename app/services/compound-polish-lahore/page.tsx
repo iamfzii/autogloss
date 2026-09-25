@@ -9,16 +9,16 @@ const Footer = dynamic(() => import('@/components/Footer'), { ssr: true, loading
 const CTASection = dynamic(() => import('@/components/CTASection'), { ssr: false, loading: () => null })
 
 export const metadata: Metadata = {
-    title: 'Premium Detail - Rs. 8,999 | Showroom Finish - AutoGloss Lahore',
-    description: 'Premium car detailing package in Lahore. Everything in Signature Detail plus 2-3 step compound polish, swirl removal, interior shampoo & plastic restoration. Rs. 8,999. Book now!',
+    title: 'Compound Polish in Lahore at Home – Rs. 8,999 | AutoGloss',
+    description: 'Car compound polish in Lahore at your doorstep — AutoGloss Premium Detail. Everything in Signature Detail plus 2-3 step compound polish, swirl removal, interior shampoo & plastic restoration. Rs. 8,999. Book now!',
     keywords: 'premium car detailing lahore, compound polish, swirl removal, interior shampoo, paint correction lahore',
     alternates: {
-      canonical: 'https://autogloss.pk/services/glass-coating',
+      canonical: 'https://autogloss.pk/services/compound-polish-lahore/',
     },
     openGraph: {
-      title: 'Premium Detail - Rs. 8,999 | Showroom Finish | AutoGloss Lahore',
+      title: 'Compound Polish in Lahore at Home – Rs. 8,999 | AutoGloss',
       description: 'Showroom finish at your doorstep. Compound polish, swirl removal, interior shampoo & plastic restoration. Rs. 8,999.',
-      url: 'https://autogloss.pk/services/glass-coating',
+      url: 'https://autogloss.pk/services/compound-polish-lahore/',
     },
 }
 
@@ -63,7 +63,7 @@ export default function PremiumDetailPage() {
               itemListElement: [
                 { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://autogloss.pk' },
                 { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://autogloss.pk/#services' },
-                { '@type': 'ListItem', position: 3, name: 'Premium Detail', item: 'https://autogloss.pk/services/glass-coating' },
+                { '@type': 'ListItem', position: 3, name: 'Premium Detail', item: 'https://autogloss.pk/services/compound-polish-lahore/' },
               ]
             }) }} />
             <Navbar forceScrolled={true} />
@@ -80,6 +80,7 @@ export default function PremiumDetailPage() {
 
                             <h1 className="text-5xl md:text-6xl font-bold text-gray-900 leading-tight animate-fade-up duration-500">
                                 Premium <span className="bg-gradient-to-r from-purple-600 to-purple-800 bg-clip-text text-transparent">Detail</span>
+                                <span className="block text-2xl md:text-3xl text-gray-600 font-semibold mt-3">Compound Polish in Lahore</span>
                             </h1>
 
                             <p className="text-xl text-gray-600 leading-relaxed">

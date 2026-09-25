@@ -4,7 +4,6 @@
 User-agent: *
 Allow: /
 Disallow: /api/
-Disallow: /_next/
 Disallow: /admin/
 
 # Sitemap location
@@ -52,5 +51,3 @@ Allow: /
 User-agent: YouBot
 Allow: /
 
-# Crawl delay for heavy crawlers
-Crawl-delay: 1

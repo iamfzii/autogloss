@@ -474,6 +474,9 @@ export default function HomeClient() {
             <p className="text-sm text-primary-500 italic">
               * Prices may vary according to the size and condition of vehicle
             </p>
+            <Link href="/car-detailing-price-lahore/" className="inline-block text-sm font-semibold text-primary-700 hover:text-primary-900 underline underline-offset-4">
+              See the full car detailing price list →
+            </Link>
           </div>
 
           {/* Mobile: Horizontal Scroll */}
@@ -1269,6 +1272,11 @@ export default function HomeClient() {
               <FaWhatsapp className="text-[#25D366]" />
               <span>Ask if we serve your area</span>
             </a>
+            <div className="mt-3">
+              <Link href="/service-areas/" className="text-sm font-semibold text-primary-700 hover:text-primary-900 underline underline-offset-4">
+                View all service areas →
+              </Link>
+            </div>
           </div>
         </div>
       </section>

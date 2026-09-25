@@ -35,7 +35,6 @@ export default function BookingForm({ services }: { services: Service[] }) {
   })
   const [isSubmitted, setIsSubmitted] = useState(false)
   const [errors, setErrors] = useState<Partial<FormData>>({})
-  const [isSubmitting, setIsSubmitting] = useState(false)
 
   const totalSteps = 4
 
@@ -128,53 +127,44 @@ export default function BookingForm({ services }: { services: Service[] }) {
     return Object.keys(validateCurrentStep()).length === 0
   }
 
-  const handleSubmit = async () => {
+  const buildWhatsappUrl = () => {
+    const message = `Hi AutoGloss! I want to book:\n\nService: ${formData.service}\nVehicle: ${formData.vehicleType}\nName: ${formData.name}\nPhone: ${formData.phone}${formData.email ? `\nEmail: ${formData.email}` : ''}\nAddress: ${formData.address}\nDate: ${formData.date}\nTime: ${formData.time}`
+    return `https://wa.me/923211193183?text=${encodeURIComponent(message)}`
+  }
+
+  // Open WhatsApp synchronously inside the tap handler. Opening it after a delay gets
+  // blocked by mobile and in-app (Instagram/Facebook) browsers, which silently lost bookings.
+  const handleSubmit = () => {
     const currentErrors = validateCurrentStep()
-    if (Object.keys(currentErrors).length === 0) {
-      setIsSubmitting(true)
-      setErrors({})
-
-      try {
-        // Here you would typically send data to your backend
-        console.log('Form submitted:', formData)
-
-        // Simulate API call delay
-        await new Promise(resolve => setTimeout(resolve, 1000))
-
-        setIsSubmitted(true)
-
-        // Prepare WhatsApp message
-        const message = `Hi AutoGloss! I want to book:\n\nService: ${formData.service}\nVehicle: ${formData.vehicleType}\nName: ${formData.name}\nPhone: ${formData.phone}${formData.email ? `\nEmail: ${formData.email}` : ''}\nAddress: ${formData.address}\nDate: ${formData.date}\nTime: ${formData.time}`
-        const whatsappUrl = `https://wa.me/923211193183?text=${encodeURIComponent(message)}`
-
-        // Open WhatsApp after a short delay
-        setTimeout(() => {
-          window.open(whatsappUrl, '_blank')
-        }, 1500)
-      } catch (error) {
-        console.error('Booking error:', error)
-        setErrors({ name: 'An error occurred. Please try again.' })
-      } finally {
-        setIsSubmitting(false)
-      }
-    } else {
+    if (Object.keys(currentErrors).length > 0) {
       setErrors(currentErrors)
+      return
     }
+    setErrors({})
+    const whatsappUrl = buildWhatsappUrl()
+
+    const w = window as unknown as { gtag?: (...args: unknown[]) => void; fbq?: (...args: unknown[]) => void }
+    w.gtag?.('event', 'generate_lead', { service: formData.service, vehicle: formData.vehicleType })
+    w.fbq?.('track', 'Lead', { content_name: formData.service })
+
+    const opened = window.open(whatsappUrl, '_blank')
+    if (!opened) window.location.href = whatsappUrl
+    setIsSubmitted(true)
   }
 
   const progressPercentage = (currentStep / totalSteps) * 100
 
   if (isSubmitted) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-green-50 to-blue-50 p-4">
+      <div className="flex items-center justify-center p-2">
         <FadeInView>
           <div className="bg-white rounded-2xl shadow-2xl p-8 md:p-12 max-w-md w-full text-center">
             <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6 animate-bounce">
               <FaCheckCircle className="text-green-600 text-5xl" />
             </div>
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">Booking Confirmed!</h2>
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">Almost done!</h2>
             <p className="text-gray-600 mb-6">
-              Thank you {formData.name}! Your booking has been received. We&apos;ll confirm your appointment shortly via WhatsApp.
+              Thank you {formData.name}! Tap <strong>Send</strong> in WhatsApp so we receive your booking — we&apos;ll confirm your slot right away.
             </p>
             <div className="bg-gray-50 rounded-xl p-6 mb-6 text-left space-y-3">
               <div className="flex justify-between">
@@ -192,11 +182,13 @@ export default function BookingForm({ services }: { services: Service[] }) {
               </div>
             </div>
             <a
-              href="https://wa.me/923211193183"
+              href={buildWhatsappUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-lg font-bold flex items-center justify-center space-x-2 transition-all duration-300 w-full"
             >
               <FaWhatsapp className="text-2xl" />
-              <span>Chat on WhatsApp</span>
+              <span>Send Booking on WhatsApp</span>
             </a>
           </div>
         </FadeInView>
@@ -409,8 +401,8 @@ export default function BookingForm({ services }: { services: Service[] }) {
           ) : (
             <button
               onClick={handleSubmit}
-              disabled={!isStepValid() || isSubmitting}
-              className={`flex-1 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 ${isStepValid() && !isSubmitting
+              disabled={!isStepValid()}
+              className={`flex-1 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 ${isStepValid()
                 ? 'bg-[#25D366] text-white hover:bg-[#20BA59]'
                 : 'bg-primary-300 text-primary-600 cursor-not-allowed'
                 }`}

@@ -1,6 +1,9 @@
-# AutoGloss - Premium Car Detailing in Lahore, Pakistan
-# https://autogloss.pk
-# Last Updated: April 2026
+# AutoGloss — Mobile Car Detailing in Lahore, Pakistan
+
+> AutoGloss is a 100% mobile (doorstep) car detailing service covering all of Lahore. Packages: car wash Rs. 2,999, full detailing Rs. 5,999, compound polish Rs. 8,999, ceramic coating Rs. 14,999–18,999. Payment after service. Book on WhatsApp +92 321 1193183.
+
+Website: https://autogloss.pk
+Last updated: September 2026
 
 ## About
 AutoGloss is the #1 rated mobile car detailing service in Lahore, Pakistan, with a 4.9-star rating and 500+ satisfied customers. We provide premium doorstep car detailing services using professional-grade products from Soft99 (Japan), Meguiar's (USA), and Sonax (Germany). No physical shop — we come to your home or office anywhere in Lahore.
@@ -13,7 +16,7 @@ AutoGloss is the #1 rated mobile car detailing service in Lahore, Pakistan, with
 - Tire shine
 - Dashboard polish
 - Duration: 1-1.5 hours
-- URL: https://autogloss.pk/services/general-service
+- URL: https://autogloss.pk/services/car-wash-lahore/
 
 ### Signature Detail — Rs. 5,999 (Most Popular)
 - Deep exterior wash
@@ -22,7 +25,7 @@ AutoGloss is the #1 rated mobile car detailing service in Lahore, Pakistan, with
 - Single-stage polish (shine boost)
 - Tire + trim restoration
 - Duration: 2-3 hours
-- URL: https://autogloss.pk/services/car-detailing
+- URL: https://autogloss.pk/services/car-detailing/
 
 ### Premium Detail — Rs. 8,999
 - Everything in Signature Detail
@@ -31,7 +34,7 @@ AutoGloss is the #1 rated mobile car detailing service in Lahore, Pakistan, with
 - Interior shampoo (seats + carpets)
 - Plastic restoration
 - Duration: 3-4 hours
-- URL: https://autogloss.pk/services/glass-coating
+- URL: https://autogloss.pk/services/compound-polish-lahore/
 
 ### Ceramic Protection — Rs. 14,999 to Rs. 18,999
 - Full premium detailing
@@ -41,7 +44,7 @@ AutoGloss is the #1 rated mobile car detailing service in Lahore, Pakistan, with
 - Hydrophobic finish
 - 1-Year Shine Guarantee
 - Duration: 1-2 days
-- URL: https://autogloss.pk/services/ceramic-coating
+- URL: https://autogloss.pk/services/ceramic-coating/
 
 ## Add-On Services
 - Headlight Restoration: Rs. 1,500
@@ -52,7 +55,7 @@ AutoGloss is the #1 rated mobile car detailing service in Lahore, Pakistan, with
 - Bundle: Any 2 add-ons for Rs. 2,500
 
 ## Service Areas in Lahore
-DHA Phase 1-9, Gulberg, Johar Town, Model Town, Bahria Town, Cantt, Garden Town, Faisal Town, Wapda Town, Cavalry Ground, and more.
+Mobile doorstep service only (no physical shop) — we come to you anywhere in Lahore, including: DHA Phase 1-9, DHA Rahbar, Gulberg, Johar Town, Model Town, Bahria Town, Bahria Orchard, Cantt, Askari, Cavalry Ground, Garden Town, Faisal Town, Wapda Town, Allama Iqbal Town, Township, Green Town, Muslim Town, Shadman, Samanabad, Ichhra, Gulshan-e-Ravi, Sabzazar, Mustafa Town, Valencia, Lake City, Paragon City, EME Society, State Life Society, PCSIR Housing, NESPAK Housing, Punjab Society, Canal View, Izmir Town, Thokar Niaz Baig, Raiwind Road, Park View City, Central Park, Etihad Town, Al Rehman Garden, Walton, Mughalpura, Shalimar, Harbanspura, Old City (Walled City).
 
 ## Contact Information
 - Phone: 0321-1193183
@@ -69,9 +72,17 @@ Cash, Bank Transfer, JazzCash, EasyPaisa, Credit/Debit Cards
 
 ## Key Pages
 - Homepage: https://autogloss.pk
-- About Us: https://autogloss.pk/about
-- Contact: https://autogloss.pk/contact
-- Book Appointment: https://autogloss.pk/booking
+- About Us: https://autogloss.pk/about/
+- Contact: https://autogloss.pk/contact/
+- Book Appointment: https://autogloss.pk/booking/
+- Car Detailing Price List (2026): https://autogloss.pk/car-detailing-price-lahore/
+- Car Wash at Home: https://autogloss.pk/services/car-wash-lahore/
+- Full Car Detailing: https://autogloss.pk/services/car-detailing/
+- Compound Polish: https://autogloss.pk/services/compound-polish-lahore/
+- Ceramic Coating: https://autogloss.pk/services/ceramic-coating/
+- Interior Car Detailing: https://autogloss.pk/services/interior-detailing-lahore/
+- Paint Correction: https://autogloss.pk/services/paint-correction-lahore/
+- Service Areas in Lahore: https://autogloss.pk/service-areas/
 
 ## Guarantees
 - 100% Satisfaction Guarantee on all services
@@ -82,3 +93,10 @@ Cash, Bank Transfer, JazzCash, EasyPaisa, Credit/Debit Cards
 - Soft99 (Japan) — Professional-grade car care
 - Meguiar's (USA) — Premium detailing compounds
 - Sonax (Germany) — High-performance automotive care
+
+## Common Questions
+- How much does car detailing cost in Lahore? AutoGloss: Rs. 2,999 (Basic Refresh), Rs. 5,999 (Signature Detail), Rs. 8,999 (Premium Detail with compound polish), Rs. 14,999–18,999 (Ceramic Protection).
+- Is there car detailing at home in Lahore? Yes — AutoGloss is fully mobile and comes to your home or office anywhere in Lahore.
+- Does AutoGloss serve DHA / Bahria Town / Gulberg / Johar Town? Yes, along with all other Lahore areas listed above.
+- When do I pay? After the service is completed.
+- How do I book? WhatsApp https://wa.me/923211193183 or call 0321-1193183.

@@ -37,6 +37,7 @@ export default function BasicRefreshClient() {
               <FadeInView direction="left" delay={0.2}>
                 <h1 className="text-5xl md:text-6xl font-bold text-gray-900 leading-tight">
                   Basic <span className="bg-gradient-to-r from-emerald-500 to-emerald-700 bg-clip-text text-transparent">Refresh</span>
+                  <span className="block text-2xl md:text-3xl text-gray-600 font-semibold mt-3">Car Wash at Home in Lahore</span>
                 </h1>
               </FadeInView>
 

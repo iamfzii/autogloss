@@ -6,10 +6,12 @@ import { FaFacebook, FaInstagram, FaWhatsapp, FaPhone, FaMapMarkerAlt, FaEnvelop
 
 export default function Footer() {
   const services = [
-    { name: 'Basic Refresh', href: '/services/general-service', price: '2,999 PKR' },
+    { name: 'Basic Refresh', href: '/services/car-wash-lahore', price: '2,999 PKR' },
     { name: 'Signature Detail', href: '/services/car-detailing', price: '5,999 PKR' },
-    { name: 'Premium Detail', href: '/services/glass-coating', price: '8,999 PKR' },
+    { name: 'Premium Detail', href: '/services/compound-polish-lahore', price: '8,999 PKR' },
     { name: 'Ceramic Protection', href: '/services/ceramic-coating', price: '14,999+ PKR' },
+    { name: 'Interior Detailing', href: '/services/interior-detailing-lahore/', price: '' },
+    { name: 'Paint Correction', href: '/services/paint-correction-lahore/', price: '' },
   ]
 
   return (
@@ -131,6 +133,16 @@ export default function Footer() {
               <li>
                 <Link href="/booking" className="text-primary-600 hover:text-primary-900 transition-colors duration-200">
                   Book Appointment
+                </Link>
+              </li>
+              <li>
+                <Link href="/car-detailing-price-lahore/" className="text-primary-600 hover:text-primary-900 transition-colors duration-200">
+                  Car Detailing Price List
+                </Link>
+              </li>
+              <li>
+                <Link href="/service-areas/" className="text-primary-600 hover:text-primary-900 transition-colors duration-200">
+                  Areas We Serve
                 </Link>
               </li>
             </ul>

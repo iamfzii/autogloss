@@ -9,16 +9,16 @@ const Footer = dynamic(() => import('@/components/Footer'), { ssr: true, loading
 const CTASection = dynamic(() => import('@/components/CTASection'), { ssr: false, loading: () => null })
 
 export const metadata: Metadata = {
-  title: 'Signature Detail - Rs. 5,999 | Most Booked Package - AutoGloss Lahore',
+  title: 'Car Detailing in Lahore at Home – Rs. 5,999 | AutoGloss',
   description: 'Our most popular car detailing package in Lahore. Deep exterior wash, interior deep cleaning, engine bay cleaning, single-stage polish & tire restoration. Only Rs. 5,999. Book now!',
   keywords: 'car detailing lahore, signature detail, paint correction lahore, interior cleaning, engine bay cleaning, best car detailing',
   alternates: {
-    canonical: 'https://autogloss.pk/services/car-detailing',
+    canonical: 'https://autogloss.pk/services/car-detailing/',
   },
   openGraph: {
-    title: 'Signature Detail - Rs. 5,999 | Most Booked | AutoGloss Lahore',
+    title: 'Car Detailing in Lahore at Home – Rs. 5,999 | AutoGloss',
     description: 'Most popular car detailing package. Deep wash, interior cleaning, engine bay, polish & tire restoration. Rs. 5,999.',
-    url: 'https://autogloss.pk/services/car-detailing',
+    url: 'https://autogloss.pk/services/car-detailing/',
   },
 }
 
@@ -63,7 +63,7 @@ export default function CarDetailingPage() {
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://autogloss.pk' },
           { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://autogloss.pk/#services' },
-          { '@type': 'ListItem', position: 3, name: 'Signature Detail', item: 'https://autogloss.pk/services/car-detailing' },
+          { '@type': 'ListItem', position: 3, name: 'Signature Detail', item: 'https://autogloss.pk/services/car-detailing/' },
         ]
       }) }} />
       <Navbar forceScrolled={true} />
@@ -80,6 +80,7 @@ export default function CarDetailingPage() {
 
               <h1 className="text-5xl md:text-6xl font-bold text-gray-900 leading-tight animate-fade-up duration-500">
                 Signature <span className="bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent">Detail</span>
+                <span className="block text-2xl md:text-3xl text-gray-600 font-semibold mt-3">Car Detailing in Lahore at Your Doorstep</span>
               </h1>
 
               <p className="text-xl text-gray-600 leading-relaxed">
@@ -138,7 +139,7 @@ export default function CarDetailingPage() {
               </a>
 
               <p className="text-center text-xs text-gray-500">
-                💡 Upgrade to <Link href="/services/glass-coating" className="text-purple-600 font-bold hover:underline">Premium Detail (Rs. 8,999)</Link> for compound polish + interior shampoo
+                💡 Upgrade to <Link href="/services/compound-polish-lahore" className="text-purple-600 font-bold hover:underline">Premium Detail (Rs. 8,999)</Link> for compound polish + interior shampoo
               </p>
             </div>
           </div>

@@ -11,6 +11,7 @@ import { FaStar, FaCheckCircle, FaShieldAlt, FaClock, FaAward, FaCar, FaTools, F
 import { useSmoothScroll } from '@/hooks/useSmoothScroll'
 import Portal from '@/components/Portal'
 import { blurDataURL } from '@/lib/placeholder-blur'
+import { serviceAreas } from '@/lib/serviceAreas'
 
 // Lazy load non-critical components with skeleton loading states (prevents CLS)
 const Footer = dynamic(() => import('@/components/Footer'), {
@@ -261,7 +262,7 @@ export default function HomeClient() {
         'Tire shine',
         'Dashboard polish'
       ],
-      href: '/services/general-service',
+      href: '/services/car-wash-lahore',
       position: 'Competes with cheap car washes — but looks way more professional'
     },
     {
@@ -305,7 +306,7 @@ export default function HomeClient() {
         'Interior shampoo (seats + carpets)',
         'Plastic restoration'
       ],
-      href: '/services/glass-coating',
+      href: '/services/compound-polish-lahore',
       position: 'Where your real margins shine'
     },
     {
@@ -413,7 +414,7 @@ export default function HomeClient() {
                 {/* CTA Buttons - WhatsApp Dominant */}
                 <div className="flex flex-col gap-3 pt-4">
                   <a
-                    href="https://wa.me/923211193183"
+                    href={`https://wa.me/923211193183?text=${encodeURIComponent("Hi AutoGloss! I'd like to book car detailing at my place. My area in Lahore is: ")}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-[#25D366] to-[#20BA59] hover:from-[#20BA59] hover:to-[#1BA84E] text-white px-8 py-5 rounded-xl font-bold text-base md:text-lg shadow-2xl hover:shadow-[0_20px_50px_rgba(37,211,102,0.5)] hover:scale-105 transition-all duration-300 border-2 border-[#1BA84E] relative overflow-hidden group"
@@ -473,6 +474,9 @@ export default function HomeClient() {
             <p className="text-sm text-primary-500 italic">
               * Prices may vary according to the size and condition of vehicle
             </p>
+            <Link href="/car-detailing-price-lahore/" className="inline-block text-sm font-semibold text-primary-700 hover:text-primary-900 underline underline-offset-4">
+              See the full car detailing price list →
+            </Link>
           </div>
 
           {/* Mobile: Horizontal Scroll */}
@@ -1243,21 +1247,21 @@ export default function HomeClient() {
           <div className="text-center mb-8 md:mb-10 space-y-3 max-w-3xl mx-auto">
             <h2 className="subheading-apple">We Serve All Lahore</h2>
             <p className="text-lg text-primary-600">
-              Mobile doorstep detailing available across all major areas
+              Mobile doorstep detailing available across every area of Lahore
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-            {["DHA Phase 1-9", "Gulberg", "Johar Town", "Model Town", "Bahria Town", "Cantt", "Garden Town", "Faisal Town", "Wapda Town", "Cavalry Ground"].map((area, index) => (
-              <div
-                key={index}
-                className="bg-white rounded-xl p-4 text-center border-2 border-primary-100 hover:border-primary-400 hover:shadow-apple transition-all duration-300"
+          <ul className="flex flex-wrap justify-center gap-2 md:gap-3">
+            {serviceAreas.map((area) => (
+              <li
+                key={area}
+                className="inline-flex items-center gap-2 bg-white rounded-full px-4 py-2 border-2 border-primary-100 hover:border-primary-400 hover:shadow-apple transition-all duration-300"
               >
-                <FaMapMarkerAlt className="text-primary-600 mx-auto mb-2 text-lg" />
-                <p className="text-sm font-semibold text-primary-900">{area}</p>
-              </div>
+                <FaMapMarkerAlt className="text-primary-600 text-sm" />
+                <span className="text-sm font-semibold text-primary-900">{area}</span>
+              </li>
             ))}
-          </div>
+          </ul>
 
           <div className="text-center mt-12">
             <p className="text-primary-600 mb-4">Don&apos;t see your area? We cover many more locations!</p>
@@ -1268,6 +1272,11 @@ export default function HomeClient() {
               <FaWhatsapp className="text-[#25D366]" />
               <span>Ask if we serve your area</span>
             </a>
+            <div className="mt-3">
+              <Link href="/service-areas/" className="text-sm font-semibold text-primary-700 hover:text-primary-900 underline underline-offset-4">
+                View all service areas →
+              </Link>
+            </div>
           </div>
         </div>
       </section>

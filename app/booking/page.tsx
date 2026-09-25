@@ -9,6 +9,9 @@ const BookingForm = dynamic(() => import('@/components/BookingForm'), { ssr: fal
 export const metadata: Metadata = {
   title: 'Book Appointment - AutoGloss Car Detailing Lahore',
   description: 'Book your car detailing service online. Easy 6-step booking process. Get 10% off your first service. Mobile service available across Lahore.',
+  alternates: {
+    canonical: 'https://autogloss.pk/booking/',
+  },
   keywords: 'book car detailing lahore, car wash booking, online booking lahore, mobile car service',
 }
 
